@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Ink in the Herculaneum scrolls · CT review</title>
+<style>
+:root{--paper:#f7f5f0;--text:#22251f;--ink:#184b4a;--weak:#5d6059;--rule:#cacac0;--tile:#e7e8df;--selected:#fffffb}
+@media(prefers-color-scheme:dark){:root{--paper:#161a19;--text:#f1f1e8;--ink:#96d7cd;--weak:#b6bcb5;--rule:#454d49;--tile:#232b27;--selected:#152a27}}
+*{box-sizing:border-box}
+body{margin:0 auto;background:var(--paper);color:var(--text);font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;max-width:1540px;padding:28px clamp(16px,3vw,54px)}
+h1,h2,p,figure{margin:0}h1{font:normal clamp(28px,3.6vw,50px)/1.13 Georgia,serif;letter-spacing:-.035em}h2{font:normal 23px/1.25 Georgia,serif}
+a{color:var(--ink);text-underline-offset:3px}button,input,select{font:inherit;color:inherit;accent-color:var(--ink)}
+button,select{color:var(--text);border:1px solid var(--rule);background:var(--paper);padding:8px 12px;border-radius:5px;min-height:42px;max-width:100%}
+button,select,input[type=range],input[type=checkbox]{cursor:pointer}
+button:hover,select:hover{background:var(--tile)}button[aria-pressed=true]{background:var(--ink);color:var(--selected);border-color:var(--ink);font-weight:600}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+header,nav,.line,.controls,.f,.settings{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.kicker{font-size:12px;color:var(--ink);font-weight:650;text-transform:uppercase;letter-spacing:.115em;margin-bottom:9px}
+#meta,.quiet,.controls span,figcaption span{font-size:14px;color:var(--weak);font-variant-numeric:tabular-nums}
+header{border-top:2px solid var(--text);padding-top:15px;margin-bottom:24px}
+nav{justify-content:flex-start;gap:7px}
+.controls{margin:18px 0;padding:14px 0;border-block:1px solid var(--rule);gap:14px 28px}
+.f,.settings{gap:10px;justify-content:flex-start}.settings{gap:12px 18px}
+.controls label{font-size:14px;font-weight:550}
+.controls output{font-size:14px;min-width:83px;font-variant-numeric:tabular-nums}
+#depth{width:clamp(120px,17vw,310px);margin:0}
+figure{min-width:0}figcaption{display:flex;align-items:center;justify-content:space-between;gap:4px 12px;flex-wrap:wrap;font-weight:550;margin-bottom:8px;min-height:28px}
+figcaption span{font-weight:400}
+#pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+#pair.stack{grid-template-columns:1fr;max-width:1050px;margin-inline:auto}
+img{display:block;width:100%;height:auto;background:#000;border-radius:2px}
+.darkInk img{filter:invert(1)}
+.notes{border-top:1px solid var(--rule);padding-top:18px;margin-top:22px;display:grid;grid-template-columns:1.2fr 1fr;align-items:start;gap:20px clamp(15px,4vw,72px)}
+.notes p{margin-top:8px;max-width:80ch}footer{margin-top:26px;border-top:1px solid var(--rule);padding-top:14px;font-size:13px;line-height:1.65;color:var(--weak)}
+footer p+p{margin-top:6px}.numbers{font-variant-numeric:tabular-nums}
+@media(max-width:820px){#pair,.notes{grid-template-columns:1fr}header{margin-bottom:16px}body{padding-top:14px}.controls{gap:13px}.controls label{width:100%}#depth{flex:1}.f{width:100%}.settings label{width:auto}.f select{width:100%}select{font-size:16px}.settings{gap:12px}}
+</style>
+<main>
+  <header>
+    <div><p class="kicker">Vesuvius Challenge · 3D ink detection</p><h1>Ink in the Herculaneum scrolls</h1></div>
+    <p id="meta"></p>
+  </header>
+  <nav aria-label="Scroll comparisons" id="cases"></nav>
+  <div class="controls">
+    <div class="f"><label for="mode">Projection</label><select id="mode">
+      <option value="mean">Mean ±4 voxels</option><option value="max">Maximum ±4 voxels</option>
+      <option value="slice">Single depth</option>
+    </select></div>
+    <div class="f"><label for="depth">Inspect depth</label><input id="depth" type="range" step="1" min="0" max="12" value="6"><output for="depth" id="offset">0 voxels</output></div>
+    <div class="f"><label for="ref">Compare with</label><select id="ref"></select></div>
+    <div class="settings"><label><input type="checkbox" id="invert"> Dark ink</label><label><input type="checkbox" id="stack"> Stack views</label></div>
+  </div>
+  <div id="pair">
+    <figure><figcaption>3D detector <span id="leftlabel"></span></figcaption><img id="prediction" alt="Rendered ink scores from the local 3D detector"></figure>
+    <figure><figcaption id="righthead"><b id="reftitle">Reference</b> <span id="rightlabel"></span></figcaption><img id="reference" alt="Published reference at the same surface positions"></figure>
+  </div>
+  <div class="notes">
+    <section aria-live="polite"><h2 id="title"></h2><p id="desc" class="numbers"></p><p class="quiet"><a id="source" target="_blank" rel="noreferrer"></a></p></section>
+    <section><h2>Reading the comparison</h2><p>Move the depth slider to inspect one slice at a time. Zero follows the surface. The sign follows the public mesh normal. Contrast stays fixed across depths, so persistent strokes remain visible.</p>
+    <p class="quiet" id="levels"></p>
+    <p class="quiet">The reference has its own grayscale range. Surface meshes enter only after prediction. Model agreement and annotation scores do not establish a transcription or a prize result.</p></section>
+  </div>
+  <footer><div id="notes"></div>
+    <p>CT scans and public renders © Vesuvius Challenge and contributors · Reader V3 and V4 by Domenico Russo · Argus V3 by Rui Conte. Displays are resampled and contrast-stretched. Data and adaptations are subject to <a href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank" rel="noreferrer">CC BY-NC 4.0</a>.</p>
+  </footer>
+</main>
+<script id="results" type="application/json">@@DATA@@</script>
+<script>
+'use strict';
+const $ = id => document.getElementById(id);
+const {panels, notes} = JSON.parse($('results').textContent);
+const setText = (id, s) => {$(id).textContent = s;};
+const select = (element, value) => {element.value = String(value);};
+let current;
+function showSource(){
+  const ref = current.refs[Number($('ref').value)];
+  $('reference').src = ref.image;
+  setText('reftitle', ref.name);
+  setText('rightlabel', ref.name === 'Ink labels' ? 'Annotated regions' : 'Surface projection');
+  $('reference').alt = current.label + ' · ' + ref.name;
+}
+function showProjection(){
+  const mode = $('mode').value;
+  const i = Number($('depth').value);
+  const offset = current.offsets[i];
+  const offsetText = (offset > 0 ? '+' : '') + offset + ' voxels';
+  $('depth').setAttribute('aria-valuetext', offsetText);
+  $('offset').value = mode === 'slice' ? offsetText : '±4 voxels';
+  const label = mode === 'slice' ? offsetText : $('mode').selectedOptions[0].textContent;
+  setText('leftlabel', label);
+  $('prediction').alt = current.label + ' · CT-only 3D detector · ' + label;
+  $('prediction').src = mode === 'slice' ? current.frames[i] : current[mode];
+}
+function showCase(index){
+  current = panels[index];
+  Array.from($('cases').children).forEach((b, i) => b.setAttribute('aria-pressed', String(index === i)));
+  setText('title', current.label);
+  setText('desc', current.description);
+  setText('meta','Model ' + current.revision + ' · ' + current.tiles.toLocaleString('en-US') + ' CT cubes');
+  setText('source',current.credit);
+  $('source').href = current.source;
+  setText('levels', 'Display range ' + current.low.toFixed(3) + ' to ' + current.high.toFixed(3) + ' in relative ink score. The numbers at left refer to the mean slab.');
+  $('ref').replaceChildren(...current.refs.map((ref,i) => new Option(ref.name,String(i))));
+  $('ref').disabled = current.refs.length === 1;
+  $('depth').max = String(current.offsets.length - 1);
+  select($('depth'),current.offsets.indexOf(0));
+  select($('mode'),'mean');
+  for (const id of ['reference','prediction']) {$(id).width = current.size[0]; $(id).height = current.size[1];}
+  showProjection();
+  showSource();
+}
+panels.forEach((panel,i) => {
+  const b = document.createElement('button');
+  b.type = 'button'; b.textContent = panel.label;
+  b.addEventListener('click',() => showCase(i));
+  $('cases').append(b);
+});
+notes.forEach(note => {
+  const p = document.createElement('p'); p.textContent = note; $('notes').append(p);
+});
+$('mode').addEventListener('change', () => {
+  if ($('mode').value !== 'slice') select($('depth'), current.offsets.indexOf(0));
+  showProjection();
+});
+$('ref').addEventListener('change', showSource);
+$('depth').addEventListener('input', () => {select($('mode'),'slice');showProjection();});
+$('invert').addEventListener('change', () => $('pair').classList.toggle('darkInk', $('invert').checked));
+$('stack').addEventListener('change', () => $('pair').classList.toggle('stack', $('stack').checked));
+showCase(0);
+</script>
+</html>

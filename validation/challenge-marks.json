@@ -1,0 +1,2186 @@
+{
+ "revision": "e549273540dd7fc62c33a9e9c09889bbbb549f02",
+ "digest": "c3f83865ecf05545af2b7188a0cedf865a28594385c8bc9e856dd7a8087206ae",
+ "size": 66191360,
+ "url": "https://huggingface.co/datasets/john6383/vesuvius-hard-negatives/resolve/e549273540dd7fc62c33a9e9c09889bbbb549f02/hard-negatives-v1.tar",
+ "source": "https://github.com/mg255/vesuvius-inclusion-test/tree/060a0c862ee39d737c989199e405fbd30bcb7365/dataset",
+ "license": "CC BY-NC 4.0",
+ "marks": {
+  "0211_s1_f1": {
+   "scroll": "PHerc0211",
+   "key": [
+    63,
+    28,
+    22
+   ],
+   "kind": "positive",
+   "side": "f",
+   "cause": "plain_papyrus",
+   "split": "test",
+   "voxel_um": 9.362,
+   "node_rc": [
+    25,
+    196
+   ],
+   "crop_yxhw": [
+    520,
+    3959,
+    428,
+    428
+   ],
+   "meta_sha256": "57b45f4c91a8bbb8d558b8e2b14ba74c3603e23faa537b3a6b22abb7cb384bc1",
+   "sha256": {
+    "mark.tif": "92a0f6d1e19a0b44ce580b059b65f80897787278cd5a119b4359c2809d5541ff",
+    "v3_f.tif": "8acfb6215c3950e681ecee6420226d979cc101574742fd25bfead37eb5e3a24c",
+    "surface.tifxyz/meta.json": "b4a898327a857cba64ed82d17c45e9ffe323048bfd9dbfc867e5ba70a3293b2c",
+    "surface.tifxyz/x.tif": "ded92bd9f882226fc8d4b79eab379752005e20f18b82013752506182d9a07fc1",
+    "surface.tifxyz/y.tif": "f31e03b8991ca28b0cd8ce8a997318185a1364d48db62bb2de07349ec5ea7727",
+    "surface.tifxyz/z.tif": "7a6207c74bdc565a62d0bdb2a129b8aae957a9f624261132507b0703bcaed8fa"
+   }
+  },
+  "0211_s1_f3": {
+   "scroll": "PHerc0211",
+   "key": [
+    65,
+    31,
+    31
+   ],
+   "kind": "positive",
+   "side": "f",
+   "cause": "plain_papyrus",
+   "split": "test",
+   "voxel_um": 9.362,
+   "node_rc": [
+    26,
+    72
+   ],
+   "crop_yxhw": [
+    559,
+    1479,
+    428,
+    428
+   ],
+   "meta_sha256": "1caff51bf88c4c2ac56559abef77c6e83c1e6c4675cf3e79aacd63dc9fc66477",
+   "sha256": {
+    "mark.tif": "2e538d2a445f9d81c56976b7bbffff728f2ce9ffba79288457bb0831a1d9a12b",
+    "v3_f.tif": "24accb8e9c1dcd92a8e439a395914b182114345a0926324df546565307d1d549",
+    "surface.tifxyz/meta.json": "448f2b241ed1b3176b02fa68e253d922164bdee7b4fe1e28741ff53db0d339ee",
+    "surface.tifxyz/x.tif": "8799fc4c36dee2da08064282f08bd08962f55f2fa31d2acbd950ae4f7905db5f",
+    "surface.tifxyz/y.tif": "b79b450eb369664ec3b83ca1d015cb15943b6cb1479bb061fbf40da176840bda",
+    "surface.tifxyz/z.tif": "da39ff798e850f4f577880e033c5260f5ff5b8a83209a41365598dec08536b80"
+   }
+  },
+  "0211_s1_f4": {
+   "scroll": "PHerc0211",
+   "key": [
+    67,
+    26,
+    24
+   ],
+   "kind": "positive",
+   "side": "f",
+   "cause": "plain_papyrus",
+   "split": "test",
+   "voxel_um": 9.362,
+   "node_rc": [
+    48,
+    210
+   ],
+   "crop_yxhw": [
+    993,
+    4223,
+    428,
+    428
+   ],
+   "meta_sha256": "dc10beeaa69e93629c6f3dc35a9d3593ce97fdd111fe9c770d1309fcf7ce550f",
+   "sha256": {
+    "mark.tif": "043ad6a1c37a686507bc8f7ea5ac0512c8962e37832ff845b6a49eecb080a94f",
+    "v3_f.tif": "635acb4c09685ea7f14d18427d94ba2783e8831ed36cd16f4b2f86f36b6855ff",
+    "surface.tifxyz/meta.json": "e50e143e94588c0184664fa83a00b2c717e620e7c5c2a3e48058a1b86e949424",
+    "surface.tifxyz/x.tif": "53db02217e1dde376d501413432713a0cc07c71fef53d1e358f6e87abac5f757",
+    "surface.tifxyz/y.tif": "b74bccd6e4cf92642bf2a684f97aff5c7a67f0d09b249f087a0c876dcc7d1a1a",
+    "surface.tifxyz/z.tif": "005402c5be0cea32abd0307e525e7bf83e2cf148fa4e20c3a7a566ef58c998e7"
+   }
+  },
+  "0211_s1_r1": {
+   "scroll": "PHerc0211",
+   "key": [
+    61,
+    25,
+    25
+   ],
+   "kind": "positive",
+   "side": "r",
+   "cause": "plain_papyrus",
+   "split": "test",
+   "voxel_um": 9.362,
+   "node_rc": [
+    13,
+    13
+   ],
+   "crop_yxhw": [
+    296,
+    289,
+    428,
+    428
+   ],
+   "meta_sha256": "8015e4d892ef467a2afb5257098512009bff12e5bdbac4ae9636cceb9d681e2f",
+   "sha256": {
+    "mark.tif": "0d612884dc7a9694409339895afdfd0707a200febfffc3d1ee6453117558a2f9",
+    "v3_r.tif": "a4db6cc3fa0d6163f9b13db1a7137be3b8f84c56ee87f7bec076d129058f5104",
+    "surface.tifxyz/meta.json": "e76dd6129e425f31a7c3d47b3e34be9c9f075f888ed4e63c5fdd53c8a86dc750",
+    "surface.tifxyz/x.tif": "096590dcba27a7d419d3bba214cdd0f3b2ec6b928006250d8b02eb2bf7df8aee",
+    "surface.tifxyz/y.tif": "8a91c5109b6e083a71fa79639a7bc901373992879826a6376bdb4af9ba13b8cd",
+    "surface.tifxyz/z.tif": "f8d734ce674f24d38320e86b95a17f85d0023e8d5e20befe3f6e5f8de52e96fb"
+   }
+  },
+  "0211_s1_r2": {
+   "scroll": "PHerc0211",
+   "key": [
+    66,
+    28,
+    20
+   ],
+   "kind": "positive",
+   "side": "r",
+   "cause": "plain_papyrus",
+   "split": "test",
+   "voxel_um": 9.362,
+   "node_rc": [
+    37,
+    181
+   ],
+   "crop_yxhw": [
+    779,
+    3659,
+    428,
+    428
+   ],
+   "meta_sha256": "afa7817a1f1801bfc7d9ddae37d78727a3cfa2ab7dc536e9d0b81d7bf72f365c",
+   "sha256": {
+    "mark.tif": "973fc70e503a6c042b67b918d24479e716adbb70342407945782d10889357d19",
+    "v3_r.tif": "e365d045356e6cae8979ebb7763799bad3fb8f3e585bd0177d686c988dfb8a2d",
+    "surface.tifxyz/meta.json": "47dd6ca831969604eba3eb9f13bdca2d7774382601ef8b06b31c05b3a3f579c0",
+    "surface.tifxyz/x.tif": "ca5e3baa5ef953080f319b8186f7515f81abe7bc93431a8c25f5f69a1c363cfc",
+    "surface.tifxyz/y.tif": "19dbaa3cf40f074059e305741f11adb478b59096cf9a3382fa150080e041892e",
+    "surface.tifxyz/z.tif": "8b01b0994b4383f2cd8c13babf628233c9472bac14281a7ba757edbd0a882e7e"
+   }
+  },
+  "0211_s1_r3": {
+   "scroll": "PHerc0211",
+   "key": [
+    66,
+    27,
+    29
+   ],
+   "kind": "positive",
+   "side": "r",
+   "cause": "plain_papyrus",
+   "split": "test",
+   "voxel_um": 9.362,
+   "node_rc": [
+    39,
+    46
+   ],
+   "crop_yxhw": [
+    800,
+    954,
+    428,
+    428
+   ],
+   "meta_sha256": "393c821dcf2b2886598255d3e17c42f80ed1c63fb39b66a0805607b544fb268e",
+   "sha256": {
+    "mark.tif": "67b629c3743a39fbf809467c87781b93169d9443b042b830751c60bee262e36f",
+    "v3_r.tif": "c3b2a10143b582c46ab62d82f4cc83976977ef48ae7db5a984cfdeed95b12b08",
+    "surface.tifxyz/meta.json": "7329e1456b2194db8c018c7510f646f36ef5f3d44473b03cf9758be4da79453b",
+    "surface.tifxyz/x.tif": "7e942653f617f17548e8834f3fd0addc59d7d9628f5b105da423fe383fc06890",
+    "surface.tifxyz/y.tif": "e5d33e36c531531e7edb836406ba2b0e433421842fd48420f3a6bebb8713a172",
+    "surface.tifxyz/z.tif": "bb47277121b991e320d18f6d4b6c108f65f0a301ac7715a6879e157df1902228"
+   }
+  },
+  "0211_s1_r4": {
+   "scroll": "PHerc0211",
+   "key": [
+    61,
+    29,
+    21
+   ],
+   "kind": "positive",
+   "side": "r",
+   "cause": "plain_papyrus",
+   "split": "test",
+   "voxel_um": 9.362,
+   "node_rc": [
+    9,
+    184
+   ],
+   "crop_yxhw": [
+    217,
+    3719,
+    428,
+    428
+   ],
+   "meta_sha256": "4f6a9daef8a9006ac32f02145ede1ef4d29a8505f821c4e5c43ac8f2c1163770",
+   "sha256": {
+    "mark.tif": "28112178269889560dcab3373cef4bb180d4297ea281e3014ef89eac6673e3dc",
+    "v3_r.tif": "13041c7b4da03bd33b96017e0c5fa50596dc22c9bf93222d391aee321e9b6186",
+    "surface.tifxyz/meta.json": "f923986c1dc2ed6ee7b10989f820c095cafdf40d500e10e8f28564469d5717c2",
+    "surface.tifxyz/x.tif": "be929ecde3fff026604dc48a6abb211c0932ea3cf936969b083f773c36b69ec1",
+    "surface.tifxyz/y.tif": "b46be947929c0355b46a9aa1b27657effcf897f0b71c80607ac768bd1e24448c",
+    "surface.tifxyz/z.tif": "e4a59369f6087ec81f9ca8fcc543a5eb8d6fcbcdba6b8839956cc15da27e618b"
+   }
+  },
+  "0306B_t1_f1": {
+   "scroll": "PHerc0306B",
+   "key": [
+    72,
+    24,
+    26
+   ],
+   "kind": "positive",
+   "side": "f",
+   "cause": "crack_gap",
+   "split": "dev",
+   "voxel_um": 8.64,
+   "node_rc": [
+    33,
+    79
+   ],
+   "crop_yxhw": [
+    686,
+    1618,
+    462,
+    462
+   ],
+   "meta_sha256": "882b5d650ae4e7020965782eb72e48a7ec6842d938a20d38095a632a42a8bdcb",
+   "sha256": {
+    "mark.tif": "8319e4e339eab7cd6e02a99a6969c913485e955b78b941115176900c46aa5e9b",
+    "v3_f.tif": "fee7d86fd724fb390970e7a6d663ed3e7bc335ddab1630724a90c7d4174e3ca7",
+    "surface.tifxyz/meta.json": "ec6826833f42316d49f07a7223b778660092112eeaf2cc3a681c0232c71c4f32",
+    "surface.tifxyz/x.tif": "9751bd97c65a2e728ef586b3cac66bc97608944b6f575d09ecdb6aac71c5e6a1",
+    "surface.tifxyz/y.tif": "9a5b479b0a808a79b9b9c68cb9430c5baaa826f9d03328a4fb54ad36c4de70ed",
+    "surface.tifxyz/z.tif": "52475505a8b8b27838ab16fcd71ffab5b8fba785407decfce60e94b20f16e32e"
+   }
+  },
+  "0306B_t1_f2": {
+   "scroll": "PHerc0306B",
+   "key": [
+    71,
+    25,
+    41
+   ],
+   "kind": "positive",
+   "side": "f",
+   "cause": "crack_gap",
+   "split": "dev",
+   "voxel_um": 8.64,
+   "node_rc": [
+    39,
+    192
+   ],
+   "crop_yxhw": [
+    803,
+    3872,
+    462,
+    462
+   ],
+   "meta_sha256": "d9b22599e034e9548737608dfdd1e677768ccc18fc734836fcc63a3993e164bc",
+   "sha256": {
+    "mark.tif": "4717e26555cbc7ccfc47a13d1de5c82fd8261e4c222d262fb02f57175a649591",
+    "v3_f.tif": "5e8a516afb917406424249e18e206ad555d1a274612c259d6482638db4f25682",
+    "surface.tifxyz/meta.json": "f96c7ee01a19e79222dd3505c37350e909599f2cfa625ae29990e6ea337aa7b1",
+    "surface.tifxyz/x.tif": "b16226c2dc7f633a1525f560e735cec0e7a76aa4bedcf95f24565f86a393d220",
+    "surface.tifxyz/y.tif": "94713154d3ec55ac4e6eb413087f0237d197ba7176d2d3b3ff227fbfed5e28ce",
+    "surface.tifxyz/z.tif": "ae2444e74cfd48bccfe9442b9b1ff5901600d99e6ae798828c0654287f0053f4"
+   }
+  },
+  "0306B_t1_f3": {
+   "scroll": "PHerc0306B",
+   "key": [
+    71,
+    22,
+    30
+   ],
+   "kind": "positive",
+   "side": "f",
+   "cause": "inclusion",
+   "split": "dev",
+   "voxel_um": 8.64,
+   "node_rc": [
+    37,
+    109
+   ],
+   "crop_yxhw": [
+    763,
+    2200,
+    462,
+    462
+   ],
+   "meta_sha256": "19c3f6ba40621a544b654664dbee98bab35405e4c45717ff7469db272fb6899c",
+   "sha256": {
+    "mark.tif": "c538b76e1823e3043d5b13359721e7a0409473015097e5ffd8e73ef0f1629c2e",
+    "v3_f.tif": "561fb65c66322ce441e86e13897ebce6f3d504a486ca3967e4d07b4956a4ff01",
+    "surface.tifxyz/meta.json": "651a4be80effccfb404837a727d39905b8b4ca01c0bb002b4677199809c7639e",
+    "surface.tifxyz/x.tif": "274c75867c99aa31d5a137450835945329eab1d062305955b769460a28a8e1c2",
+    "surface.tifxyz/y.tif": "9f618ab3def9f920897a03d31ad933042544085d466a96e1fb6e2ad8453d59bc",
+    "surface.tifxyz/z.tif": "c4ad859f66b4544a0753f9dc2e944b743d24097605f0e9185ea40745d8725fa2"
+   }
+  },
+  "0306B_t1_f4": {
+   "scroll": "PHerc0306B",
+   "key": [
+    73,
+    28,
+    24
+   ],
+   "kind": "positive",
+   "side": "f",
+   "cause": "crack_gap",
+   "split": "dev",
+   "voxel_um": 8.64,
+   "node_rc": [
+    34,
+    52
+   ],
+   "crop_yxhw": [
+    705,
+    1063,
+    462,
+    462
+   ],
+   "meta_sha256": "474de150cbc2d4d629499f6fd1f271ba202785363a9bdb9fd2eeea4e5d896271",
+   "sha256": {
+    "mark.tif": "037ae4eecd4c2ca137fbc6c1ef9efcfee4cde3ebf0880042625e145b4aabec15",
+    "v3_f.tif": "e37475777df1ac8ff9befc36baf73fd9b49f67085d06bb472225ac7d5d4458b9",
+    "surface.tifxyz/meta.json": "62296532bf631187fc37c7ce0e576544ca39d88a382014ec8a03ef33ebe48ec9",
+    "surface.tifxyz/x.tif": "b484679d6cbedeebffae9b3f37050647ac6d25acfb938c7026006e169e532220",
+    "surface.tifxyz/y.tif": "bc5ddc121ffc328f8ad2f6a070066896f8189228f4dab8798213d1de980662c4",
+    "surface.tifxyz/z.tif": "0171c5aae97b7e25b22e1843ccc9ede8d38a14d18faaeb0db47dc0392d1129a2"
+   }
+  },
+  "0306B_w052_f2": {
+   "scroll": "PHerc0306B",
+   "key": [
+    68,
+    39,
+    35
+   ],
+   "kind": "negative",
+   "side": "f",
+   "cause": "crack_gap",
+   "split": "dev",
+   "voxel_um": 8.64,
+   "node_rc": [
+    6,
+    47
+   ],
+   "crop_yxhw": [
+    141,
+    974,
+    462,
+    462
+   ],
+   "meta_sha256": "131241408d9210f7cd1b024f020672a67f67f3c8f5c8f62ff225e134ee73eb1b",
+   "sha256": {
+    "mark.tif": "e01ffe07a10e3dbb00a0315113e140fecae0106ebeb3e04f925aa38869794d27",
+    "v3_f.tif": "4bd3b99598dff22002b9b7c7007f467f2b62ab07e05f0c802ce672d2f1bada30",
+    "surface.tifxyz/meta.json": "87d3b09cdf220186fec3441e05291f79c36c6f725b079644213e8168d8277539",
+    "surface.tifxyz/x.tif": "52bcfed849ec368c1d8a32bd9cf42d9566873354897973945bb802abd682ed4e",
+    "surface.tifxyz/y.tif": "f51f2b8c5fc1d4b019a01160a9a746cbc025edf2a9fee5a6a06d44298a39dfb3",
+    "surface.tifxyz/z.tif": "0a92dc78131f6f9dfb15ad811e93ac66fe403bdf394362c16758402575c2d90f"
+   }
+  },
+  "0306B_w052_f3": {
+   "scroll": "PHerc0306B",
+   "key": [
+    73,
+    29,
+    43
+   ],
+   "kind": "negative",
+   "side": "f",
+   "cause": "crack_gap",
+   "split": "dev",
+   "voxel_um": 8.64,
+   "node_rc": [
+    63,
+    168
+   ],
+   "crop_yxhw": [
+    1296,
+    3388,
+    462,
+    462
+   ],
+   "meta_sha256": "ac6d25797c975d53f781647be8d1717b91e1a569ec1fc745a7cf4d451f353c73",
+   "sha256": {
+    "mark.tif": "c40d8a4db1626a6b09acbd81a60489c80b6faade3e48b8adccf54d3b9a16a3cc",
+    "v3_f.tif": "6a6bb0e336020d3f484bfea81c9ac2052970b3921cd7fa36c01313d290cc8e68",
+    "surface.tifxyz/meta.json": "65fc4dd69d631a6fee016023b92d50e890613dafc751a315b8a4d52ca3177516",
+    "surface.tifxyz/x.tif": "a6604f85b856532b85537312774ae87d6a9e0331c77032b21a88003f58276fd1",
+    "surface.tifxyz/y.tif": "30d5976eb4ad3541d60d879f7c884acd69858e1260ab77e13ad5f51e2113c2c6",
+    "surface.tifxyz/z.tif": "41757afe9d481139b98c2cb0d3fd883b9758f1753db39c78ca587904d3d48dd7"
+   }
+  },
+  "0306B_w052_f4": {
+   "scroll": "PHerc0306B",
+   "key": [
+    72,
+    28,
+    40
+   ],
+   "kind": "negative",
+   "side": "f",
+   "cause": "crack_gap",
+   "split": "dev",
+   "voxel_um": 8.64,
+   "node_rc": [
+    60,
+    189
+   ],
+   "crop_yxhw": [
+    1238,
+    3811,
+    462,
+    462
+   ],
+   "meta_sha256": "7a421f28ac27e6b26256c8f9db9100dbd0042cc7c5bbe0b8fd0ce662d8532cc7",
+   "sha256": {
+    "mark.tif": "74f5ff8231efaca5e606baf2ad61bcad63aa7d902fc7dc1cd80ee67f6d7035a7",
+    "v3_f.tif": "3e6a850da555068236ec1a3f3aa274ebe206a8a637dbf2ed3f109596e602ac58",
+    "surface.tifxyz/meta.json": "8edd95fa3c3edd1a5ccf74431b6b99b17199a086e283d48029f0ea07b66b2bef",
+    "surface.tifxyz/x.tif": "54ebc189ef45ea03942b00fa74b84290e23abd1a9bd0e8a405a6983487d9be3a",
+    "surface.tifxyz/y.tif": "2cfaa5713cba63072b4524d338f34ee0615cd1896976030c89a07f34a1b2f137",
+    "surface.tifxyz/z.tif": "86a6a09c82b1271f0f07f070033b62023867c73ac05d86d02882245cc67160db"
+   }
+  },
+  "0306B_w052_f6": {
+   "scroll": "PHerc0306B",
+   "key": [
+    73,
+    36,
+    35
+   ],
+   "kind": "negative",
+   "side": "f",
+   "cause": "plain_papyrus",
+   "split": "dev",
+   "voxel_um": 8.64,
+   "node_rc": [
+    46,
+    41
+   ],
+   "crop_yxhw": [
+    958,
+    849,
+    462,
+    462
+   ],
+   "meta_sha256": "1b573f1f140646269e08bf6942a60b6f3e1773fd4cfd3659c0c61a0667735493",
+   "sha256": {
+    "mark.tif": "89b7ea8922233a7ac042334ae7c5292b3482efb2c4e530996575326722f9ae3c",
+    "v3_f.tif": "a021622147fdb54736edba765732b6b1134f3d3a38772ba59f932857eed9f9ca",
+    "surface.tifxyz/meta.json": "685d67658ad7e6a948483b98f07836c983d125c79ea2311d7a3cbf8e1cfc2e9c",
+    "surface.tifxyz/x.tif": "69d9e648a5d3fc4e823239bef444290729bb79ed046bf0825bd1952e046c2a44",
+    "surface.tifxyz/y.tif": "22c5433adcd06407ff5d87f8d71bd648c1dc6a01b97004b0689f37cfcda2b727",
+    "surface.tifxyz/z.tif": "5a0ab7e784b784b1b4624b693a42da4d6eb8d5dabeb6d87f2aa191bf012be698"
+   }
+  },
+  "0306B_w052_r1": {
+   "scroll": "PHerc0306B",
+   "key": [
+    75,
+    37,
+    37
+   ],
+   "kind": "negative",
+   "side": "r",
+   "cause": "crack_gap",
+   "split": "dev",
+   "voxel_um": 8.64,
+   "node_rc": [
+    59,
+    60
+   ],
+   "crop_yxhw": [
+    1203,
+    1227,
+    462,
+    462
+   ],
+   "meta_sha256": "3e5e596152290ede2508618fc88d77d473a98779b6a3d56fc6e36b0fd365b609",
+   "sha256": {
+    "mark.tif": "0fd208ba5163a5bce46518f09c99fc51fb15492f3b8db10c87ec4af853c39008",
+    "v3_r.tif": "74c09a478c10ae335e0e5843f0f8fccd4b3239e2b0df285188cbc5674edf97a6",
+    "surface.tifxyz/meta.json": "e183ae5d6057dba76aedb4ecc464c45f69dd4e8485e694752a0dcda9cc907a84",
+    "surface.tifxyz/x.tif": "e40fbe2308d03ea98e904bcd72163343954de2f3e1e35fc8aae96ae005d69f5e",
+    "surface.tifxyz/y.tif": "a32bb533c032db1a0b99729d7bde0d6321205e239687aaeb9edd193fdc56b847",
+    "surface.tifxyz/z.tif": "1cacc3227e81762c2bdb177bd6a4f19516f9330456dab0171ab7b2437c234f7b"
+   }
+  },
+  "0306B_w052_r3": {
+   "scroll": "PHerc0306B",
+   "key": [
+    69,
+    29,
+    39
+   ],
+   "kind": "negative",
+   "side": "r",
+   "cause": "plain_papyrus",
+   "split": "dev",
+   "voxel_um": 8.64,
+   "node_rc": [
+    38,
+    195
+   ],
+   "crop_yxhw": [
+    789,
+    3937,
+    462,
+    462
+   ],
+   "meta_sha256": "0d2fbea4f8ea7bf938bf94da9f8122f034625932de11f65421333d2016a24afe",
+   "sha256": {
+    "mark.tif": "733854ec33a2e58e1087edaa2ecd63e24df02a9997875e51631e1c7b033f8248",
+    "v3_r.tif": "f981b962e021c306a8c77a60925cf340c9a7738c1cc733f388796a02c39cac75",
+    "surface.tifxyz/meta.json": "df2e8ac59b32b2b5aba917a72fd6edf55217bac3fb7bbe0cf51996bad63aeaef",
+    "surface.tifxyz/x.tif": "fdd6eab173add2e4e1ea7dfe365d4d99338e27c9874fccb0a7ee56f1209c2bd3",
+    "surface.tifxyz/y.tif": "b1abf2009d97416f181d58a60ef21d408bed2c1ad60b6488a1054171bdb4d1c6",
+    "surface.tifxyz/z.tif": "c0f4c75abc3edf4d03408d2a8b310ca52d2c7470ebd1a34f790826b9b445cbe1"
+   }
+  },
+  "0306B_w052_r4": {
+   "scroll": "PHerc0306B",
+   "key": [
+    74,
+    34,
+    33
+   ],
+   "kind": "negative",
+   "side": "r",
+   "cause": "crack_gap",
+   "split": "dev",
+   "voxel_um": 8.64,
+   "node_rc": [
+    52,
+    21
+   ],
+   "crop_yxhw": [
+    1066,
+    454,
+    462,
+    462
+   ],
+   "meta_sha256": "5d58b2880e2905989d027276c100bad74f664938c43432a7428c5668e15fa0e3",
+   "sha256": {
+    "mark.tif": "3caf3aeeba4a409caa7af55bdf0e882136a86769e68c134cdad134f3ef33a390",
+    "v3_r.tif": "fc30d27edfbf230b116893aa4a8000ceb2bb57be1757930bdbf803d84a9134e6",
+    "surface.tifxyz/meta.json": "d7f091fd594b89544f08861500e79c403c9e0229fcc08625d3119a09caad8650",
+    "surface.tifxyz/x.tif": "f92c6014cb694bddecde35031c0c0cd74ef7714e09e026f6e4139997c4b80c96",
+    "surface.tifxyz/y.tif": "6eee294a49458c8490b51cfe64dd885b527cbb87af49284dd15236690dd137b8",
+    "surface.tifxyz/z.tif": "0214e4f4b3fcb3ee4b571d70179d12d93e703bfa33329fea8d691a7eba3d43a5"
+   }
+  },
+  "0306B_w052_r5": {
+   "scroll": "PHerc0306B",
+   "key": [
+    69,
+    30,
+    41
+   ],
+   "kind": "negative",
+   "side": "r",
+   "cause": "crack_gap",
+   "split": "dev",
+   "voxel_um": 8.64,
+   "node_rc": [
+    35,
+    176
+   ],
+   "crop_yxhw": [
+    729,
+    3548,
+    462,
+    462
+   ],
+   "meta_sha256": "52838fe9ada71b44457dede634f121bc2deacf052a40b100051cfa9b5095135b",
+   "sha256": {
+    "mark.tif": "ec8e6120057dfc090c416e7218b906a54cc4f6c0edc088e5c41f05dd0d1ffe36",
+    "v3_r.tif": "e7872da92b6da07f3dd7974fd555c26758541851fa74e26f827b067f10f2f5d6",
+    "surface.tifxyz/meta.json": "e0be47e7b18ae1d1998ac3f904857cdad92b7ad2bb72cb4424b054eaa322f250",
+    "surface.tifxyz/x.tif": "a3e26af3ec19f266c7c6872025720894d9e60bd9570efc6828cbe032a0de77f1",
+    "surface.tifxyz/y.tif": "02f0e4acf319b02dfece490912667f79cc40d702d5485b45a6254c10f97a91f4",
+    "surface.tifxyz/z.tif": "00018155a64ba49d8d9f3c61ef112060b71d5b21e078a6962e93f14865002610"
+   }
+  },
+  "0306B_w052_r6": {
+   "scroll": "PHerc0306B",
+   "key": [
+    74,
+    38,
+    41
+   ],
+   "kind": "negative",
+   "side": "r",
+   "cause": "crack_gap",
+   "split": "dev",
+   "voxel_um": 8.64,
+   "node_rc": [
+    56,
+    87
+   ],
+   "crop_yxhw": [
+    1151,
+    1761,
+    462,
+    462
+   ],
+   "meta_sha256": "f93760f58e96c983a9d59b0f5d457fcda93a3674cc6ad178e8ede1b06ca0a2d3",
+   "sha256": {
+    "mark.tif": "049499281003a303f4fbc09073cd7cf4dc801b10eeb624013c20806e5598cd43",
+    "v3_r.tif": "5b796ac9df8c66c76b353564e0ee813ff66530978cfd8221d29c4025b555a230",
+    "surface.tifxyz/meta.json": "4c363a6672ea91e8f50a503fa0abe5848db4c3bc690b1abbc618b930da809470",
+    "surface.tifxyz/x.tif": "8ecd0c78a7edead54b1c0bd6c2c8056f0b40535f7c3d497b6358be00883030b9",
+    "surface.tifxyz/y.tif": "33c3513a0f0b9a454111efcac623e3028e3b684bee2dd562a6e65071dda6113c",
+    "surface.tifxyz/z.tif": "0e0732bd70239c58a9f85fd32f81166d91f6909970f3aabbae9e47a1ecd141a6"
+   }
+  },
+  "0306B_w053_f4": {
+   "scroll": "PHerc0306B",
+   "key": [
+    74,
+    36,
+    46
+   ],
+   "kind": "negative",
+   "side": "f",
+   "cause": "crack_gap",
+   "split": "dev",
+   "voxel_um": 8.64,
+   "node_rc": [
+    55,
+    124
+   ],
+   "crop_yxhw": [
+    1120,
+    2506,
+    462,
+    462
+   ],
+   "meta_sha256": "23708a5c021189a2c8765eb50c82325bb91deeea9409082260a65706cc045caf",
+   "sha256": {
+    "mark.tif": "9dd4cb98ce23d76d68c5d440b6540c66876ca91698a5e1f98d340ecd1e6fbc51",
+    "v3_f.tif": "1ec91dd6e3b231c2fe76fba08a11ac18eca311be1efd9478af145564fa2adc8b",
+    "surface.tifxyz/meta.json": "dd4713aa697789c0650832b1c8c5173e8c6e50028e8f097473a2b5c9dd10da83",
+    "surface.tifxyz/x.tif": "104d042ab204c38be0d5c698eee1fdad7605893de993788b9b24147876f1046a",
+    "surface.tifxyz/y.tif": "19dda1b06ba0744f557215936348e2defd7ac32bf39414e60b622c52d8b351ef",
+    "surface.tifxyz/z.tif": "4257d1c273befb42a8a5105ac7301be57ca042973f1647ba3e29e55ea8ae61e1"
+   }
+  },
+  "0306B_w053_f5": {
+   "scroll": "PHerc0306B",
+   "key": [
+    72,
+    28,
+    41
+   ],
+   "kind": "negative",
+   "side": "f",
+   "cause": "plain_papyrus",
+   "split": "dev",
+   "voxel_um": 8.64,
+   "node_rc": [
+    60,
+    186
+   ],
+   "crop_yxhw": [
+    1223,
+    3759,
+    462,
+    462
+   ],
+   "meta_sha256": "171d6638df1ed7956aadf9e5c139b29aad2c6c1694a0f5fb8522715f41ca6f0a",
+   "sha256": {
+    "mark.tif": "e8a0c9dfebbc89f1b0de60440db5728ae5148f701c6a18ae2f5069813e272e69",
+    "v3_f.tif": "1d3f5632182f8414704570ea997cc5baff02609fb0efc303c59b849a1d31af87",
+    "surface.tifxyz/meta.json": "ea491a9b5db19d9ab4cf1c4e153f220b43e35177b8557d87090d551db71efae7",
+    "surface.tifxyz/x.tif": "c6a2747a04948b0e521f8873160a6352cd820b6b0bfe94ccd3f68342b864659a",
+    "surface.tifxyz/y.tif": "38df1cc789e215ed44942d8e9ff0ee0d3a26f42bcdb4b3a0f6ac37f0e54ccad3",
+    "surface.tifxyz/z.tif": "d7f4cf7be1ce2d25b2f885f3b5437d0c8323f4f9ba1ebaedba191b691d9c37d7"
+   }
+  },
+  "0306B_w053_f6": {
+   "scroll": "PHerc0306B",
+   "key": [
+    73,
+    38,
+    42
+   ],
+   "kind": "negative",
+   "side": "f",
+   "cause": "plain_papyrus",
+   "split": "dev",
+   "voxel_um": 8.64,
+   "node_rc": [
+    42,
+    93
+   ],
+   "crop_yxhw": [
+    878,
+    1897,
+    462,
+    462
+   ],
+   "meta_sha256": "a511c7c01413bdcb0650122dd828619965b9c3487e7d534922764a429c2c6d6a",
+   "sha256": {
+    "mark.tif": "22f4e4c8e6110ad197309126f0e92fa5ae6bf60d21f1c268e40b40e227a72286",
+    "v3_f.tif": "344a2654228a23d4d3f1b4675f3ac926ec054b55aacaa4d54b42124e5942b734",
+    "surface.tifxyz/meta.json": "ce52cd03347d0cd9140e10b04f40a3daefcfdb70e9103c17f05047da86265f8d",
+    "surface.tifxyz/x.tif": "4c4e3113a816949c0e22d7536e3e553da3643c4dc6dbe35125423e691cef12c8",
+    "surface.tifxyz/y.tif": "b3f83e389601e3d83dc2c6578a3ad55ef662d0f60e7594a8fc4c4669ea89b64d",
+    "surface.tifxyz/z.tif": "35e94c62051b540181041f79f92b266dc2550867b84c07f8d87a9b59586e3d5d"
+   }
+  },
+  "0306B_w053_r1": {
+   "scroll": "PHerc0306B",
+   "key": [
+    69,
+    38,
+    42
+   ],
+   "kind": "negative",
+   "side": "r",
+   "cause": "neighbour_layer",
+   "split": "dev",
+   "voxel_um": 8.64,
+   "node_rc": [
+    21,
+    99
+   ],
+   "crop_yxhw": [
+    441,
+    2011,
+    462,
+    462
+   ],
+   "meta_sha256": "8468e5a0c972bacadac4b35531977b4c08a8cf46fba7077c6acadbda1efc2cba",
+   "sha256": {
+    "mark.tif": "40883af1783e503a2cc0ddb34efd0e71f2f578354d20c4ce466944a93d7ae7c7",
+    "v3_r.tif": "3bba1f19e3512594666ecf4ca1aef3d8dd9661ff954f2e495cf2fcf97e45a483",
+    "surface.tifxyz/meta.json": "2a191bd229c5bf2e0e88bc74df57b2928174722808bf9cd01ea886e765b9da41",
+    "surface.tifxyz/x.tif": "c33a098414f2cba665646066e0447938c858815e59c3bd5d1ec4a86d2b94b101",
+    "surface.tifxyz/y.tif": "9b66852170660fe0cd8d16c5c9f687ae4e9670ac57a256de8cb146b2fa13fd67",
+    "surface.tifxyz/z.tif": "1c574919026e16f40da792d0f14e33299deb535e3e4eca2010ca83c73738ced5"
+   }
+  },
+  "0306B_w053_r2": {
+   "scroll": "PHerc0306B",
+   "key": [
+    74,
+    23,
+    35
+   ],
+   "kind": "negative",
+   "side": "r",
+   "cause": "plain_papyrus",
+   "split": "dev",
+   "voxel_um": 8.64,
+   "node_rc": [
+    81,
+    232
+   ],
+   "crop_yxhw": [
+    1651,
+    4662,
+    462,
+    462
+   ],
+   "meta_sha256": "2c3a491be1fa92b765154de9a3e3555d7b5d02206b0404cd90da3cf3f8cade34",
+   "sha256": {
+    "mark.tif": "70f2a5feff549946b1a8da1629fe7cb305565edcc0013e71af7d766b69171583",
+    "v3_r.tif": "abd99cb0d8663cbef1694eb3e125b1dd51043e3f55b5634e67e337790b91caa6",
+    "surface.tifxyz/meta.json": "2edbf4581e643fe22555da563545dda79d8153e024b3b9468301ea570e3aca8b",
+    "surface.tifxyz/x.tif": "c93458f9dcc1636ad4da912fb51c473dbaf80a73580eca826a68d6b73558a125",
+    "surface.tifxyz/y.tif": "aa623048de6491f864d6c73511dbe439e8f9cf5cb738188035878d1b9ca31f70",
+    "surface.tifxyz/z.tif": "8809b3a18d398d98039921efecd299d973f8ffb163f7d7c90e158b6a060eb7c0"
+   }
+  },
+  "0306B_w053_r3": {
+   "scroll": "PHerc0306B",
+   "key": [
+    73,
+    38,
+    42
+   ],
+   "kind": "negative",
+   "side": "r",
+   "cause": "plain_papyrus",
+   "split": "dev",
+   "voxel_um": 8.64,
+   "node_rc": [
+    42,
+    90
+   ],
+   "crop_yxhw": [
+    863,
+    1827,
+    462,
+    462
+   ],
+   "meta_sha256": "a4a1b52cc0b76179d99d59817efba626fa29bcf12f6568b775088c0c4577ad64",
+   "sha256": {
+    "mark.tif": "e0ea83b45632a4ea83b76033001d67634e807f65644660efc9af9501f1c8dfa5",
+    "v3_r.tif": "da63173e7dc57d2ef63b2269e8736a326c9896cc91b0b032b59019701f504a0c",
+    "surface.tifxyz/meta.json": "111677940db9216d54be380a7cb36cb522d06d3a4fb295ff850b3f5d632b4189",
+    "surface.tifxyz/x.tif": "03ef76cff5cf5b234c862c1e3389a9774d376e6628ddd42de222b5c9c3f089a8",
+    "surface.tifxyz/y.tif": "94e57f1da327e20b8f6da87cf70f944d418b1e44af97e892adb66fc5d9df750d",
+    "surface.tifxyz/z.tif": "9a928bd3a0ca205cae48b8aa90ac301d094acc36e71af3688e9545ce8f1854e8"
+   }
+  },
+  "0306B_w053_r4": {
+   "scroll": "PHerc0306B",
+   "key": [
+    67,
+    38,
+    44
+   ],
+   "kind": "negative",
+   "side": "r",
+   "cause": "neighbour_layer",
+   "split": "dev",
+   "voxel_um": 8.64,
+   "node_rc": [
+    9,
+    113
+   ],
+   "crop_yxhw": [
+    217,
+    2282,
+    462,
+    462
+   ],
+   "meta_sha256": "eced079f4eb98e84c9407d7d2e927ffa0b06983fca16d8610bdc288e83c4a9ce",
+   "sha256": {
+    "mark.tif": "2e95713d0c597fdb4359fe046e884a7995ea793d31ab2c498e89670769931b7e",
+    "v3_r.tif": "63512c4c92e0d8fbabb99891b29b3587891cef1c1095ca9d8107eb5cc18148ba",
+    "surface.tifxyz/meta.json": "eaea3df5c1a3c6f9286d33ca610e6565c096d55a8e81f909457f06324da9ecf8",
+    "surface.tifxyz/x.tif": "5233def0679c6f90dc8012f40f6f683eaf824c1da0aeffb1f7300fa0040722a6",
+    "surface.tifxyz/y.tif": "b9becf138eadfedacd5ddbc608ffd3b1c60c23a91241c0bd3de76523acbd002a",
+    "surface.tifxyz/z.tif": "095e474bd9516e7d50275da9d722aeedd470cdb581037cb43646f2ca1ac7bcda"
+   }
+  },
+  "0306B_w053_r5": {
+   "scroll": "PHerc0306B",
+   "key": [
+    74,
+    31,
+    45
+   ],
+   "kind": "negative",
+   "side": "r",
+   "cause": "plain_papyrus",
+   "split": "dev",
+   "voxel_um": 8.64,
+   "node_rc": [
+    65,
+    152
+   ],
+   "crop_yxhw": [
+    1325,
+    3067,
+    462,
+    462
+   ],
+   "meta_sha256": "7f437fa4969d396c3a8d07ac3e6687c9a448edcdbc7eadbc6f7d10e7c5603a6e",
+   "sha256": {
+    "mark.tif": "a7185759460a9ed2db97ec5de08ca16931139b615ce5bb85e171283c1d9698fc",
+    "v3_r.tif": "fbaace20bd085bde1d10f1aee9ffa873e50cecb03602461bc2f1f596d6fafd2c",
+    "surface.tifxyz/meta.json": "7e06eb903c6f2be6dbc373bfd6fffc0a6e9e7ab70b75bf468bb68b9613a6ccbb",
+    "surface.tifxyz/x.tif": "42df235ca49e9912e57a762a10b33dfec031cccf937343121e06cd13dcba6957",
+    "surface.tifxyz/y.tif": "9e18a982f2662b0b0a73d5cb6a59ea2d3276aea86b3746fd2167fb332c52817a",
+    "surface.tifxyz/z.tif": "0304eb87f39930f1c1844ec698c7549bab5269ca1972ded56f9d119b2af33176"
+   }
+  },
+  "0306B_w053_r6": {
+   "scroll": "PHerc0306B",
+   "key": [
+    73,
+    25,
+    30
+   ],
+   "kind": "negative",
+   "side": "r",
+   "cause": "plain_papyrus",
+   "split": "dev",
+   "voxel_um": 8.64,
+   "node_rc": [
+    65,
+    265
+   ],
+   "crop_yxhw": [
+    1321,
+    5320,
+    462,
+    462
+   ],
+   "meta_sha256": "423c341a911810a9ff9787f56c9c78744b285cc2568473bebef2d48754d4e090",
+   "sha256": {
+    "mark.tif": "5d33244f01bee2868d240f8737d2452e135a545ddb1089b27e65235e2ad0fded",
+    "v3_r.tif": "7789b64a227576e7b302d2594953aa617b02a575d11fe359996cfbb53ca9416a",
+    "surface.tifxyz/meta.json": "06c486faf3588916b8736c33ec8b88f379f4b7f809447dafd095e6adc391ef23",
+    "surface.tifxyz/x.tif": "84a6a34f5bf8b59ad127e0613be0c171f24102e24cc3f3acfdbf10f7ad50d052",
+    "surface.tifxyz/y.tif": "df388bff2e9134d7ca0ee7757181551c586c22778ab32214e4222267b34a6da8",
+    "surface.tifxyz/z.tif": "fa40b4ae24ff8ec614b579a4335aadc8d4d56fa58054b173421fddbe8a3bc98f"
+   }
+  },
+  "0306B_w054_f1": {
+   "scroll": "PHerc0306B",
+   "key": [
+    68,
+    40,
+    36
+   ],
+   "kind": "negative",
+   "side": "f",
+   "cause": "crack_gap",
+   "split": "test",
+   "voxel_um": 8.64,
+   "node_rc": [
+    7,
+    61
+   ],
+   "crop_yxhw": [
+    179,
+    1245,
+    462,
+    462
+   ],
+   "meta_sha256": "4d9d56685a4a48f93a517885a55ea3c46ff0bf698124b68feebb0f69280e0530",
+   "sha256": {
+    "mark.tif": "b99e93327a807d9569aeb0511f0ea37ac46cf6b2eb19724c0acff0983926076f",
+    "v3_f.tif": "2a8d2937fc5566d71afccfb1bae37e7e360debce2ea31c6b9a4d6d7967f079de",
+    "surface.tifxyz/meta.json": "80c359abbcf3426ea2fbedc259b5cb1e0d8bd9b7c9042e1838363e1a7ca25022",
+    "surface.tifxyz/x.tif": "a11e17cab0eb327e698cdab7c0ee972178945a1b5d816dc6dab0d7dcae30529f",
+    "surface.tifxyz/y.tif": "e03c5cfcf3d54a3189e833ac3bb520ec41f8c5b5477c7ef445c3d83aba7e53cd",
+    "surface.tifxyz/z.tif": "88bbd763f10b3cb2e74da2ff4684296b69eb85c9e7b5a0e0f4e07c69cdcaea32"
+   }
+  },
+  "0306B_w054_f2": {
+   "scroll": "PHerc0306B",
+   "key": [
+    71,
+    30,
+    44
+   ],
+   "kind": "negative",
+   "side": "f",
+   "cause": "crack_gap",
+   "split": "test",
+   "voxel_um": 8.64,
+   "node_rc": [
+    46,
+    175
+   ],
+   "crop_yxhw": [
+    952,
+    3524,
+    462,
+    462
+   ],
+   "meta_sha256": "82f93d58e6c491cb869ae73b2f8e376f20c3b51d75ab3a5d055304f3a9d5c1b9",
+   "sha256": {
+    "mark.tif": "305324f135dfaab15530f67153986ac23aac96a0b23477fa5c723ecc49edbacd",
+    "v3_f.tif": "89d8e355b4432a91e2eba47f48c3ab2be3eaf428669ca6a440ba0025c4868f54",
+    "surface.tifxyz/meta.json": "6c32ab2c62315e2c9d26031a3f7cf664a3d3c9fd221924f91a522c95eacb9078",
+    "surface.tifxyz/x.tif": "d30cc44762d2ff257886ab33bca43e9c4bd8ae882819beab1b801dfc220e1aef",
+    "surface.tifxyz/y.tif": "fbd78e27f3fc17256faacf8925958dc9bc21b7ad87bd8b81b2397b4e1973c685",
+    "surface.tifxyz/z.tif": "fa165313e7bd493507cc9b85c4f68051f26f4c4e6312df44950eb0a3aa8fd9d8"
+   }
+  },
+  "0306B_w054_f3": {
+   "scroll": "PHerc0306B",
+   "key": [
+    72,
+    24,
+    31
+   ],
+   "kind": "negative",
+   "side": "f",
+   "cause": "crack_gap",
+   "split": "test",
+   "voxel_um": 8.64,
+   "node_rc": [
+    57,
+    269
+   ],
+   "crop_yxhw": [
+    1168,
+    5411,
+    462,
+    462
+   ],
+   "meta_sha256": "027a4bb916427c0f7ea9489bcd0aaef53bdd24f90bbd021a073bd9841303d9b2",
+   "sha256": {
+    "mark.tif": "9f16cc2af1a1bdb7d88922af0485ee746dcfd485afb18efcdb143c944093ff00",
+    "v3_f.tif": "0cf4f0d83bfc59043903d35382e0635c54a7074c1debd90c6f7f481ffae5322c",
+    "surface.tifxyz/meta.json": "c9208f11d3d546220771de651acfbd75eb553042afd0334631063d3a6ae182c4",
+    "surface.tifxyz/x.tif": "8ccf16c5a5927330658065000c9fe0ad12d61b2f8943b9ad8fe8babfe54f4090",
+    "surface.tifxyz/y.tif": "911f65dd4d732c8db769fdc412e8dd93bce59faf3a57761ac6765e478e4a6274",
+    "surface.tifxyz/z.tif": "f20bdb2cdea229ec49ad346b3e47299cabfef16d24957d03777c416b981c08a2"
+   }
+  },
+  "0306B_w054_f4": {
+   "scroll": "PHerc0306B",
+   "key": [
+    70,
+    27,
+    37
+   ],
+   "kind": "negative",
+   "side": "f",
+   "cause": "crack_gap",
+   "split": "test",
+   "voxel_um": 8.64,
+   "node_rc": [
+    41,
+    224
+   ],
+   "crop_yxhw": [
+    849,
+    4517,
+    462,
+    462
+   ],
+   "meta_sha256": "523791dc976b0104d9ebabc7dd377517e982ccbd3815b7daf9ea474439e82273",
+   "sha256": {
+    "mark.tif": "57744c27adf25e120520288847c74cba93f1429e6398110f56794d68f0c6b6bb",
+    "v3_f.tif": "2f05981989ae52f5146e41a8fe483d42d5f686bdbcb08fb50c3539780a48b8e2",
+    "surface.tifxyz/meta.json": "66897e59e8ae6cc377a8031852c6dabf514225fb22a51330e8b14b4c6c7f6cbe",
+    "surface.tifxyz/x.tif": "54ec9c5730500d42251e5cfd214f1fd7dc93f7c9dbe3742fc32e3b13d165c6df",
+    "surface.tifxyz/y.tif": "1ab93f4fec1fe13556b5b222fa9cfe56e66b83e25da67650c2b40414ed92c9d2",
+    "surface.tifxyz/z.tif": "e5a444a47353abffd01cd829c5947c7805b6d7316c613ca4fd1fb6097159e1f3"
+   }
+  },
+  "0306B_w054_r1": {
+   "scroll": "PHerc0306B",
+   "key": [
+    72,
+    25,
+    37
+   ],
+   "kind": "negative",
+   "side": "r",
+   "cause": "crack_gap",
+   "split": "test",
+   "voxel_um": 8.64,
+   "node_rc": [
+    58,
+    229
+   ],
+   "crop_yxhw": [
+    1193,
+    4602,
+    462,
+    462
+   ],
+   "meta_sha256": "75b5c69ee5b1d3d6e1ef2e3742ce8ed65dabc9c95dd30ec944fd36a20c92b756",
+   "sha256": {
+    "mark.tif": "519cbe42d1f76015335a55e5e0d41cc08dcb54a4cd663f1103e93907afeaa42a",
+    "v3_r.tif": "0924c2d9ca489cad4fcb362488bd472dd5abe84477da1f68361e7cda81df6931",
+    "surface.tifxyz/meta.json": "91ea9b62210cf90ab8eee8d795f81f2d62eef51eec8ceecd7731bc198a0c0527",
+    "surface.tifxyz/x.tif": "090bcc97d0bcf6ef6afaa5e01a85c09687e2f672d4c1de008cfd699fc70cb5c4",
+    "surface.tifxyz/y.tif": "bfedb46c19f6785596dc90fd3d559af2ec5b9f1c90fc904ecdcf9318bf289cb3",
+    "surface.tifxyz/z.tif": "815ab24362a859657c78cf82c786676f748e7544e980c31108f528e93eb4ccad"
+   }
+  },
+  "0306B_w054_r2": {
+   "scroll": "PHerc0306B",
+   "key": [
+    70,
+    28,
+    42
+   ],
+   "kind": "negative",
+   "side": "r",
+   "cause": "plain_papyrus",
+   "split": "test",
+   "voxel_um": 8.64,
+   "node_rc": [
+    45,
+    194
+   ],
+   "crop_yxhw": [
+    925,
+    3916,
+    462,
+    462
+   ],
+   "meta_sha256": "4c70774944317a686ac7d30df6fa48da413bdc21e562b72ac837e6b226d5933b",
+   "sha256": {
+    "mark.tif": "66d6b05a054a300aa3f90e5c0eb3f5358f0183264e3deef77f67d2ad81d4f542",
+    "v3_r.tif": "9ca092b81c9a310ea64a95503eb0483b7a4b950e7552c90ad4c33226f55d5241",
+    "surface.tifxyz/meta.json": "fa4613667dfbe4077645526e614a74d9121e35119c0022cb9f69622c34110c6a",
+    "surface.tifxyz/x.tif": "10ea43316dde5cc4b2214653dadf6d416c921bb0ac2ec037d66eac42535889e3",
+    "surface.tifxyz/y.tif": "f38ee67b80ac1423ef03eeb5efac80006b3431a69afd59d44f9403f9f37cc464",
+    "surface.tifxyz/z.tif": "7b7ddca6c952605b69478c899d17b60c289bda8b66936175cda828c65ea0684b"
+   }
+  },
+  "0306B_w054_r4": {
+   "scroll": "PHerc0306B",
+   "key": [
+    71,
+    28,
+    26
+   ],
+   "kind": "negative",
+   "side": "r",
+   "cause": "crack_gap",
+   "split": "test",
+   "voxel_um": 8.64,
+   "node_rc": [
+    40,
+    308
+   ],
+   "crop_yxhw": [
+    820,
+    6189,
+    462,
+    462
+   ],
+   "meta_sha256": "f10082ce553a684733cfe44183d232f712f1fef98ac51693b4d0dd8c332b29ba",
+   "sha256": {
+    "mark.tif": "a1e6cd1c2760682f17493ffad3a48c6a20b03ed9edd407c5e63cc8bb947c5875",
+    "v3_r.tif": "1ff87bae1cc0ac1fb755a56e71551b2e82b2dc7dcf7cb53d6bb72d97ddc9f7c4",
+    "surface.tifxyz/meta.json": "4910ef839e3f181d251057bc299b91d2b97a1b9a52352cf6e4f89db873de97a6",
+    "surface.tifxyz/x.tif": "ffb9d9b041f2b4fcf4ba8ed5742531821e27fa909a7425a38c500ad420caaf8e",
+    "surface.tifxyz/y.tif": "282340c6f2ff188a15765cbebb44722e7542c04008c6f6fc8ce7969d9f43a43b",
+    "surface.tifxyz/z.tif": "4634e34891c2650bcaf15879e6f3eaed547b33c7b9c304675a3c68b324c5b674"
+   }
+  },
+  "0306B_w054_r5": {
+   "scroll": "PHerc0306B",
+   "key": [
+    68,
+    28,
+    34
+   ],
+   "kind": "negative",
+   "side": "r",
+   "cause": "crack_gap",
+   "split": "test",
+   "voxel_um": 8.64,
+   "node_rc": [
+    23,
+    240
+   ],
+   "crop_yxhw": [
+    492,
+    4839,
+    462,
+    462
+   ],
+   "meta_sha256": "51d4b391956a1272737c39dbc278f38bc2d3181df2dd272382d17747f9f4d78a",
+   "sha256": {
+    "mark.tif": "c05ca1a9849b005f689998095531246f4fc65f5ae8743ce120e2eb1c2b8a0f98",
+    "v3_r.tif": "0d9c53e6152a6cbacb55a03756d7bf80829f143296ee58647382f7b7fa7c58a4",
+    "surface.tifxyz/meta.json": "d8ecdc92d6e0bd8a56ebefdbb021263f885289bcb15ec0de2a01c569f95373d8",
+    "surface.tifxyz/x.tif": "8165f65ba88bed5b591f6dfb130043604673e7783069e1730c1a7d2b83c11f0b",
+    "surface.tifxyz/y.tif": "5dd15826ac9bb8f641c4e5fb335745c7c286b4dc1be0a0b68ed8f238a5104516",
+    "surface.tifxyz/z.tif": "e22498cf2a7943a257810d919d33a2f11aad9f96dc76fbd2debb7ba6f2e6aa07"
+   }
+  },
+  "0343_w047-048_r1": {
+   "scroll": "PHerc0343",
+   "key": [
+    81,
+    34,
+    45
+   ],
+   "kind": "positive",
+   "side": "r",
+   "cause": "crack_gap",
+   "split": "dev",
+   "voxel_um": 8.64,
+   "node_rc": [
+    40,
+    171
+   ],
+   "crop_yxhw": [
+    828,
+    3453,
+    462,
+    462
+   ],
+   "meta_sha256": "c3eadb1c04966ed369df160fd686ca139ffd150c5abf6c57d841a4ecaf148c01",
+   "sha256": {
+    "mark.tif": "e5a4b039f746eca1706f3358e9f994791edeac6bb166866a5915894655c50404",
+    "v3_r.tif": "e7cbc2be90ec611ef812482a4178ca4f3aa24fa72b920b213c4293d3f8971184",
+    "surface.tifxyz/meta.json": "df2874a2d341f3b218401a6064701f68341c2cf79766ee2a0bd52bb4fc8c4376",
+    "surface.tifxyz/x.tif": "34790b44f6acf8aff4fb6da8650a1023619ba68d35cef21efd09f845338fe551",
+    "surface.tifxyz/y.tif": "029cdfdd0686bba30a4f01b0399310f42c55deffb2c9bcf5c7facc68096389b6",
+    "surface.tifxyz/z.tif": "d17824189a7fecd6d0bce1ba5c4afc1e6b9ef15c2487cc7d6dd5a34e67da27fc"
+   }
+  },
+  "0343_w047-048_r2": {
+   "scroll": "PHerc0343",
+   "key": [
+    82,
+    37,
+    41
+   ],
+   "kind": "positive",
+   "side": "r",
+   "cause": "crack_gap",
+   "split": "dev",
+   "voxel_um": 8.64,
+   "node_rc": [
+    34,
+    206
+   ],
+   "crop_yxhw": [
+    712,
+    4156,
+    462,
+    462
+   ],
+   "meta_sha256": "66ad8364c75fb4732d0f5e09d26f5aed13a07bdd2616bec61534df1ba5b35345",
+   "sha256": {
+    "mark.tif": "1633d476a41a970492c89851ccc0bc71b69ff24f206a8c727c53e7a9974d424d",
+    "v3_r.tif": "f531cac132f00b82a19d669348f2998fc366adaf1e3ac559664cc530587d8d2a",
+    "surface.tifxyz/meta.json": "5ce8f95d5040df835ffb0f4735c0826947e1f0047b7ec49db4377b40fa59d335",
+    "surface.tifxyz/x.tif": "431524d414f8d83284064a6ed190da29084dad7b92eaa84e6ca3ab1f6d93c3fc",
+    "surface.tifxyz/y.tif": "e4b4cdad63caeee650cb779fef1fec38f2c12585c61e6edf45477dabed367527",
+    "surface.tifxyz/z.tif": "71564c00a6ab23ffd695039ec0845f6ffa7dce208873d3e417e9d4020457e750"
+   }
+  },
+  "0343_w047-048_r3": {
+   "scroll": "PHerc0343",
+   "key": [
+    82,
+    36,
+    35
+   ],
+   "kind": "positive",
+   "side": "r",
+   "cause": "crack_gap",
+   "split": "dev",
+   "voxel_um": 8.64,
+   "node_rc": [
+    32,
+    245
+   ],
+   "crop_yxhw": [
+    666,
+    4922,
+    462,
+    462
+   ],
+   "meta_sha256": "b4661f15e7412c39eee2e4c1d849ae9cf83289d6dbe7ea212431df7df08bbc18",
+   "sha256": {
+    "mark.tif": "701bffc0680945a52abaddf8a8076a62b89f0145686fce2903d3f1c3bdf498a5",
+    "v3_r.tif": "0cf642d2cfeb6b1fb58ab786218013857e31f928cb6c26483ec1db5acc917c26",
+    "surface.tifxyz/meta.json": "ec4cea16e6588cb33212bdcbd07ab2a1b211f3ebdbc29a24bf7f1d9172908183",
+    "surface.tifxyz/x.tif": "ce3899939d192c50f85c8829fbd098930a94c139c0ca2ea5bdac83358e77ad8a",
+    "surface.tifxyz/y.tif": "0964dfae230f5d1fde36b558f65242f42ff1f9a49ef2d784f4874456e1fcd3f7",
+    "surface.tifxyz/z.tif": "d716babc352fbeb6a22af1ffb7b03871fc1c3bef90662e7009aef44fbb382450"
+   }
+  },
+  "0343_w047-048_r4": {
+   "scroll": "PHerc0343",
+   "key": [
+    78,
+    28,
+    42
+   ],
+   "kind": "positive",
+   "side": "r",
+   "cause": "crack_gap",
+   "split": "dev",
+   "voxel_um": 8.64,
+   "node_rc": [
+    46,
+    123
+   ],
+   "crop_yxhw": [
+    941,
+    2486,
+    462,
+    462
+   ],
+   "meta_sha256": "f449c8bf5462e5efc5c55678bc843000e6e146608866e74e74b90b3bae0fa9fc",
+   "sha256": {
+    "mark.tif": "8f4bcca13a67847f1cb60e3a86bcfc074e310d8753e8def7a32c464659d11fed",
+    "v3_r.tif": "5719276336987862fe4557d0c1137c1c63177b837a0747a0916afa04d392d8f5",
+    "surface.tifxyz/meta.json": "1f76db578ab62a3eb41e44a932746fe6e0523824fae2140cec5f790fe8c9d8b1",
+    "surface.tifxyz/x.tif": "4d09fd58a620b0fbd29e9f69aa412fb0a1595080f6cd27f6e44622296ee3d3aa",
+    "surface.tifxyz/y.tif": "6379ba2592cb7e84f7ccb1ad0a9f0c25df0febcbd7548d4f7e5fa696b8d1ca15",
+    "surface.tifxyz/z.tif": "8b2af0e70f23f8eabd9cae70048797b737177ff99c77b598745955d920645dc3"
+   }
+  },
+  "0841_w00_r1": {
+   "scroll": "PHerc0841",
+   "key": [
+    114,
+    32,
+    26
+   ],
+   "kind": "positive",
+   "side": "r",
+   "cause": "crack_gap",
+   "split": "dev",
+   "voxel_um": 9.366,
+   "node_rc": [
+    58,
+    40
+   ],
+   "crop_yxhw": [
+    1192,
+    821,
+    428,
+    428
+   ],
+   "meta_sha256": "f5db1f39f1ccd7b98e56e046d2f45063cadc3a3282bb8ff76d0c22c35883a0e1",
+   "sha256": {
+    "mark.tif": "eb0eb2701fcafe53410f904d8257cb1cb295714f102da9e6ee271c23e7b5673f",
+    "v3_r.tif": "0b0b361e854b7a08485eb0e8b0607ad86cfdf66ed73d45919a5d9fe5d0a4b7a6",
+    "surface.tifxyz/meta.json": "2d47dc6d81e2f84611d975c3d87941955caee94176e37da05bbdf53f72dc47b9",
+    "surface.tifxyz/x.tif": "26266b5be7efe2bd41c56c305fb76b6986bbce996470b27320fcb68b02f889b1",
+    "surface.tifxyz/y.tif": "1e3a10131fea406b27e1e4786043aaf5bdeb071a89fd0df9c61072700244e284",
+    "surface.tifxyz/z.tif": "6b31e61646bd3b64b88ae06fe824b64fd8fd983c963aab2cb69715161dc63e96"
+   }
+  },
+  "0841_w00_r2": {
+   "scroll": "PHerc0841",
+   "key": [
+    119,
+    30,
+    25
+   ],
+   "kind": "positive",
+   "side": "r",
+   "cause": "fibre",
+   "split": "dev",
+   "voxel_um": 9.366,
+   "node_rc": [
+    90,
+    22
+   ],
+   "crop_yxhw": [
+    1825,
+    479,
+    428,
+    428
+   ],
+   "meta_sha256": "9bc59ebd692eb9b2e8757d9b76aac3bbaf4996e750f6b9309a3c8ec33ed57fad",
+   "sha256": {
+    "mark.tif": "05cbb6d088c26493ea820d54359b8c29339ccc697f13fccd4af1932143963d0c",
+    "v3_r.tif": "0e8c2f7daad0d6dc53ee5052bcdc102486a4b6b2f946cbe29a147b756c9b84e9",
+    "surface.tifxyz/meta.json": "54f4956d74af5be3e1ebfd2c98366faec8c77320be7b35475812af4982c81950",
+    "surface.tifxyz/x.tif": "1fd2abb92468aabfa83003b77e16df1e1c51d5760f42d7705ea0f54013f9f029",
+    "surface.tifxyz/y.tif": "e846fa01791b12eeb45d2bb626004d4671e1f8c8a1e5e1c586efad2fd169d6dd",
+    "surface.tifxyz/z.tif": "c420c351fb6ce1f4eaabd4531f58ed56e886da67e07271f463f2a4339675dfa8"
+   }
+  },
+  "0841_w00_r3": {
+   "scroll": "PHerc0841",
+   "key": [
+    107,
+    31,
+    29
+   ],
+   "kind": "positive",
+   "side": "r",
+   "cause": "crack_gap",
+   "split": "dev",
+   "voxel_um": 9.366,
+   "node_rc": [
+    2,
+    35
+   ],
+   "crop_yxhw": [
+    79,
+    738,
+    428,
+    428
+   ],
+   "meta_sha256": "ed9014d81cedd069c1f443cfa7f82a2b87a2e25661041ec74e8ae272bbbef59f",
+   "sha256": {
+    "mark.tif": "23b6724c468b1be12cb835f5f727a8ba9b2a46b57e00b32bfcbce8a01c7d4967",
+    "v3_r.tif": "d1a436edea6df2db6ffabeaee32f31edcf9cc8428138e29d0fe5d277557d707f",
+    "surface.tifxyz/meta.json": "cd61a75fb41f30445da839415d7ccf5f49286a6722877521dc3e7d4619967a0e",
+    "surface.tifxyz/x.tif": "f0d5730bde0cdff75125c80db8b9593cd7fd2d94646027841d824bd8aa53308d",
+    "surface.tifxyz/y.tif": "512500beaac9dc7401613f2bd4333f3a1eceaba974affcc2e05f65c42b70517f",
+    "surface.tifxyz/z.tif": "2ca3d3667173190de0014ee399bc6fa82a3ee8e2ad475a9ff5ee9711659cfcaf"
+   }
+  },
+  "0846A_c2_f1": {
+   "scroll": "PHerc0846A",
+   "key": [
+    47,
+    37,
+    34
+   ],
+   "kind": "negative",
+   "side": "f",
+   "cause": "plain_papyrus",
+   "split": "dev",
+   "voxel_um": 9.362,
+   "node_rc": [
+    20,
+    32
+   ],
+   "crop_yxhw": [
+    437,
+    662,
+    428,
+    428
+   ],
+   "meta_sha256": "7fb4681b9cf381f6482cc2cc98d5a13b1a50024454a5a4099916530cd9493219",
+   "sha256": {
+    "mark.tif": "924213e86e95fc9c690e660663760573ca7bed817ac1bc73749380ab0ea02570",
+    "v3_f.tif": "340fcdb13e5a21fc11672b32b73dca461020780246d724524a6ab941d391292b",
+    "surface.tifxyz/meta.json": "022e367ce5f242b52bb4e718b072a5d7d646f70184cc4def14188c2725d53b60",
+    "surface.tifxyz/x.tif": "5cf9547ef5c3308c79cc965e5dc53443c3a83d35c86658d5a5e6d56027950bc8",
+    "surface.tifxyz/y.tif": "ef087dec64994bb8c2a9f1b831956d5bbd499cac4b8006eab71113fcdc4a2d9e",
+    "surface.tifxyz/z.tif": "0e5be94e42bea7086a4d4babd914ec990fb22c5d306696b2c56f2b54dd348640"
+   }
+  },
+  "0846A_c2_f2": {
+   "scroll": "PHerc0846A",
+   "key": [
+    49,
+    39,
+    20
+   ],
+   "kind": "negative",
+   "side": "f",
+   "cause": "crack_gap",
+   "split": "dev",
+   "voxel_um": 9.362,
+   "node_rc": [
+    33,
+    124
+   ],
+   "crop_yxhw": [
+    697,
+    2502,
+    428,
+    428
+   ],
+   "meta_sha256": "9e6a9364e049a862f172d0736e6d58fa0e8a0ba55cb1b9033177231c9e4d8fca",
+   "sha256": {
+    "mark.tif": "69a6c991c92db0986329eb111021597bef3a7079f7d2817f6adfc4c74ec7a5a7",
+    "v3_f.tif": "08a7761b4914480f61af0562add0921530d110a9c64a478fac412896acc44009",
+    "surface.tifxyz/meta.json": "2ade3787cafc022c159d17534e4f5a592deb31a5987059a753c0ccef91571c3b",
+    "surface.tifxyz/x.tif": "882a463a884a70df8aceedef783854d8c49a4b0baf56cbb27c4f26beeacd4736",
+    "surface.tifxyz/y.tif": "bf22cfe04f7159f23f3574df96081a7323e4967e709a6dd2f6394dae92cfdee4",
+    "surface.tifxyz/z.tif": "158d9cd1377e06b69c09c843c6f2a95706bbae1fef4ff159d7078750145cbfb7"
+   }
+  },
+  "0846A_c2_f5": {
+   "scroll": "PHerc0846A",
+   "key": [
+    57,
+    39,
+    16
+   ],
+   "kind": "negative",
+   "side": "f",
+   "cause": "neighbour_layer",
+   "split": "dev",
+   "voxel_um": 9.362,
+   "node_rc": [
+    85,
+    144
+   ],
+   "crop_yxhw": [
+    1720,
+    2904,
+    428,
+    428
+   ],
+   "meta_sha256": "c9d97b872372834edbc3d9a6bc504add490dffbdecbd9f67332c2a733f162c9a",
+   "sha256": {
+    "mark.tif": "09eb6892b95fac649e830d940e94fedbbbf948c311ca826e0bb727490d4b0fb8",
+    "v3_f.tif": "21f943e39130fce36df919af04136d1b45f8b75b86b7cfa4fd1e725d27f06b82",
+    "surface.tifxyz/meta.json": "caa24ebd51812ee5aa0321d5155178741d149d4616cc7b6fa745277920702e78",
+    "surface.tifxyz/x.tif": "3210df7cb90a9c6438f02324dd3012afef7a28768035f48b202da656840b40be",
+    "surface.tifxyz/y.tif": "d72663ca4a10f5de4ad264db671a54892da45a3cb316a4596dccba030f1c257e",
+    "surface.tifxyz/z.tif": "4aff61ded627694c4830854eabce4e800abb52363cc4497e726c944a22210a86"
+   }
+  },
+  "0846A_c2_f6": {
+   "scroll": "PHerc0846A",
+   "key": [
+    46,
+    39,
+    20
+   ],
+   "kind": "negative",
+   "side": "f",
+   "cause": "inclusion",
+   "split": "dev",
+   "voxel_um": 9.362,
+   "node_rc": [
+    13,
+    123
+   ],
+   "crop_yxhw": [
+    294,
+    2494,
+    428,
+    428
+   ],
+   "meta_sha256": "18753d1288cf0b33f3e16af44c0a00f764e60d913b898b5c31d437cd60445128",
+   "sha256": {
+    "mark.tif": "e6e73a9ae4f260b55f337df281974c3e538cb8ac7e640d2df5f4f113bc9110b4",
+    "v3_f.tif": "3739e6be8acb937abef0a8d867083da6475adef817781ca0a06c9bbbb564eff4",
+    "surface.tifxyz/meta.json": "475f78ced8a9e06cc9781fd4efedcb14c3dd4be77a2da19076fd6769ef2d476a",
+    "surface.tifxyz/x.tif": "d8376aa92c43103fba5378eb6fe7751ac3a656805cf0199eb2f01b05872d758a",
+    "surface.tifxyz/y.tif": "df0e7451c9f61f3088a39e8f6b556603a16f156c2fac34f59a86ba5152015ad5",
+    "surface.tifxyz/z.tif": "54886e03312db7b24ade52f6edf58af16d9bdef81fafc3c354dad582a949c1db"
+   }
+  },
+  "0846A_c2_r1": {
+   "scroll": "PHerc0846A",
+   "key": [
+    52,
+    37,
+    27
+   ],
+   "kind": "negative",
+   "side": "r",
+   "cause": "plain_papyrus",
+   "split": "dev",
+   "voxel_um": 9.362,
+   "node_rc": [
+    55,
+    72
+   ],
+   "crop_yxhw": [
+    1133,
+    1470,
+    428,
+    428
+   ],
+   "meta_sha256": "3c729eda43d32e610c5bd8955c8fe260fd6075785b98bf87c2371e86c4308195",
+   "sha256": {
+    "mark.tif": "34d37b846e825b8df52009ca735219c2770e31cfcecd9a8cea717eb95f710257",
+    "v3_r.tif": "75b0fee922064d9000d52cc0fcce23a064461eef7c8a1b93eb71643f2f0790be",
+    "surface.tifxyz/meta.json": "4fa702fcf47b405704f513f5f3517da56a9ed55f7610c6b639736081152d15b4",
+    "surface.tifxyz/x.tif": "aae64a9f798ca821ab2b227e7ec7731c9e9c01ed90bf50075e38b039faf05d86",
+    "surface.tifxyz/y.tif": "6946131576c81c84f888cfb4836d0a9d72b8b69f2320174caec22346cea185a9",
+    "surface.tifxyz/z.tif": "5c63058e0ce8a525e1c0583e4c18d082152b1509eb26736382973dc4cdc01b8b"
+   }
+  },
+  "0846A_c2_r3": {
+   "scroll": "PHerc0846A",
+   "key": [
+    57,
+    39,
+    17
+   ],
+   "kind": "negative",
+   "side": "r",
+   "cause": "neighbour_layer",
+   "split": "dev",
+   "voxel_um": 9.362,
+   "node_rc": [
+    82,
+    142
+   ],
+   "crop_yxhw": [
+    1674,
+    2872,
+    428,
+    428
+   ],
+   "meta_sha256": "85062d3f93265cae83cf1aab98e6f2f92939f364fd119861cbfe2b2961cc41bf",
+   "sha256": {
+    "mark.tif": "12ec992a63daefb35998e91ae0975eedc27a73ad959e9313ebe57343385d7a0a",
+    "v3_r.tif": "7752c44fa961aa1f386c92b5973bcfe69200ab1629e96ce3a7b6a4a33e7d55ff",
+    "surface.tifxyz/meta.json": "df069453d7a1734887996651594a3dac262bf74d47cc547a0ebca246a9f33435",
+    "surface.tifxyz/x.tif": "7f934a019fb30bb7ce2ecd9bb9e7a1beda3d232ba37a1b7e7e7c5e64d473b75b",
+    "surface.tifxyz/y.tif": "75c1f02fe6b24f6c6ceb14e3feb9f89a0e619102721e5d840b115111712fdc62",
+    "surface.tifxyz/z.tif": "2d06a0c719affe78c9e37b5a38a5e98de6b23e7f24c13518bf6960f81a83a238"
+   }
+  },
+  "0846A_c2_r5": {
+   "scroll": "PHerc0846A",
+   "key": [
+    47,
+    38,
+    25
+   ],
+   "kind": "negative",
+   "side": "r",
+   "cause": "crack_gap",
+   "split": "dev",
+   "voxel_um": 9.362,
+   "node_rc": [
+    19,
+    87
+   ],
+   "crop_yxhw": [
+    415,
+    1779,
+    428,
+    428
+   ],
+   "meta_sha256": "66adb39e7e6ff0938409e574531ff8a4e11bc242e210e58ea8cdf215cb84ad24",
+   "sha256": {
+    "mark.tif": "a1540a3a78a16b0cdebd805c65c1579fc8ad50ff85088b24d5b821d24a93de38",
+    "v3_r.tif": "299e5334234832ed79d241e9a46624c2b1d2c38256f3cd56e4e48bbc21d6da2f",
+    "surface.tifxyz/meta.json": "e7e766e776e89115194a2415985b2f0f0f0566ae5fe27609a0f7823c01b5f860",
+    "surface.tifxyz/x.tif": "e9edc165e3eb0e6a0943f7cc7c70947d1d1e96ff03fb462d17360ce0d02dd708",
+    "surface.tifxyz/y.tif": "8a9df7f23f426b9c2dd1425f4945275f99953f2fe7a34c8edb7fb4bfa0ba3863",
+    "surface.tifxyz/z.tif": "68e5cd4d21a9ed01b30c4008068591e20289ecd4faa39cc05cc6711f2dfe3921"
+   }
+  },
+  "0846A_c2_r6": {
+   "scroll": "PHerc0846A",
+   "key": [
+    49,
+    37,
+    34
+   ],
+   "kind": "negative",
+   "side": "r",
+   "cause": "crack_gap",
+   "split": "dev",
+   "voxel_um": 9.362,
+   "node_rc": [
+    34,
+    33
+   ],
+   "crop_yxhw": [
+    712,
+    691,
+    428,
+    428
+   ],
+   "meta_sha256": "836135728729d53badf3d6a69577a1fb9d692ecfc1f3d6ed54f660268438e308",
+   "sha256": {
+    "mark.tif": "1eda180e6b3f3fe855ce661437d8d9e3c4fa6e95e616b18c61460d139dfbf2bf",
+    "v3_r.tif": "0b4ae4c68ab69126f87666e8ea4520d6523dfca69bf2f32665dad184043c4ebf",
+    "surface.tifxyz/meta.json": "c276f28d786d4296c720d0b9d68c9af0cd804381ceb9b13da5e1dde9a585246f",
+    "surface.tifxyz/x.tif": "2ce4b21b501d05b00118f2694429450503196975fa6cef694ec7b8994415f735",
+    "surface.tifxyz/y.tif": "7ceb65f273d3dac49829337142f04deabb6d128170542a27a4bed098e5b359ae",
+    "surface.tifxyz/z.tif": "0e9e1a860882ebfca07bff6e854f345d6b510f1ac1399df57da1bc72b3569567"
+   }
+  },
+  "0846B_c1_f2": {
+   "scroll": "PHerc0846B",
+   "key": [
+    35,
+    28,
+    37
+   ],
+   "kind": "negative",
+   "side": "f",
+   "cause": "plain_papyrus",
+   "split": "dev",
+   "voxel_um": 9.362,
+   "node_rc": [
+    62,
+    33
+   ],
+   "crop_yxhw": [
+    1264,
+    696,
+    428,
+    428
+   ],
+   "meta_sha256": "a0d508e7b4a288b8a1c8b092766e39ce87eec2e140788f83181a0c21ff033c8e",
+   "sha256": {
+    "mark.tif": "7e9d5d60f63945c443ff7af6a9ee1ba1714ca894fd400b6c4d80a802b707a9c2",
+    "v3_f.tif": "da34f167dbee3bf59a8e70211a2f9ebf73c84e3712faac3d9d54116ef40c844f",
+    "surface.tifxyz/meta.json": "5935cf7db41f3f4eb7f774bf5c90d7e1b8267d576eb29dfac624bbc94750a20f",
+    "surface.tifxyz/x.tif": "84ac11a362c1feaecce40ad35393705341f0f559193ec0305d20fd5be905577c",
+    "surface.tifxyz/y.tif": "8bb968fa1df15913d405c05a1d06a56c41a257bab3b87af2c7bd343eec2dcb61",
+    "surface.tifxyz/z.tif": "3ec53edac6b701935dccf65321ca3b9ea5ab137f9282cd8b81e0b9306e81ef5d"
+   }
+  },
+  "0846B_c1_f5": {
+   "scroll": "PHerc0846B",
+   "key": [
+    32,
+    33,
+    38
+   ],
+   "kind": "negative",
+   "side": "f",
+   "cause": "crack_gap",
+   "split": "dev",
+   "voxel_um": 9.362,
+   "node_rc": [
+    39,
+    77
+   ],
+   "crop_yxhw": [
+    805,
+    1561,
+    428,
+    428
+   ],
+   "meta_sha256": "a6e192975376ed2b5703c2c336180a8714170600df489bdfdb2065c3da36550e",
+   "sha256": {
+    "mark.tif": "c1f52e61ffc0a258698a26e4a03457008307897d5eacc6557bffecc74a844417",
+    "v3_f.tif": "7024d025469d38009abfbc9c2c77da4daa8acb55e486d2221e3146af0be69c27",
+    "surface.tifxyz/meta.json": "e3c7bb28b1d80283eea478701f922689a21d4153af63fbece63b23132f4d16aa",
+    "surface.tifxyz/x.tif": "fb9ec0f8009b3bce16a9849b46d20615b0f2781013285d09eac4e1418d71322b",
+    "surface.tifxyz/y.tif": "ee820e53a7d7e3c387d19ed260e88456fba1e65b02b7e7347ba029d281eccb24",
+    "surface.tifxyz/z.tif": "d456dadbead635621cbe462e1d6f4998f70224f91096bd3632a3a21c16982543"
+   }
+  },
+  "0846B_c1_r1": {
+   "scroll": "PHerc0846B",
+   "key": [
+    28,
+    36,
+    40
+   ],
+   "kind": "negative",
+   "side": "r",
+   "cause": "crack_gap",
+   "split": "dev",
+   "voxel_um": 9.362,
+   "node_rc": [
+    14,
+    100
+   ],
+   "crop_yxhw": [
+    314,
+    2034,
+    428,
+    428
+   ],
+   "meta_sha256": "0a63ef4f98845e8c1adfcb0958a0d4b63e00575bb6839c4148bc25d469cbf89f",
+   "sha256": {
+    "mark.tif": "6c64929f15b7e909a188ad0aa94a05c1e7ada7109919cfe0ab7987fc71426176",
+    "v3_r.tif": "5e83d0a2acad5f126e660988c3b6e719c2ae5404a517c146a5f4b6bace276ef6",
+    "surface.tifxyz/meta.json": "abcab2aad35ac6cfa3332e6cd9ade5958c46f53a5fb54d8a9b52ab872a2882ab",
+    "surface.tifxyz/x.tif": "e4c28b9afd46c6ea1878c4b8a1a69b836cdff1350d810fe4f12b1a92aa3c8d30",
+    "surface.tifxyz/y.tif": "c17422353a9100b2846a6cf0243b268e356137e94249b2182f4220ad4244f1e6",
+    "surface.tifxyz/z.tif": "ff4f538f3d9b574e8fe7605a29cc704b27e484626929a6cd99b6a760ee54982c"
+   }
+  },
+  "0846B_c1_r2": {
+   "scroll": "PHerc0846B",
+   "key": [
+    29,
+    31,
+    35
+   ],
+   "kind": "negative",
+   "side": "r",
+   "cause": "crack_gap",
+   "split": "dev",
+   "voxel_um": 9.362,
+   "node_rc": [
+    20,
+    56
+   ],
+   "crop_yxhw": [
+    438,
+    1151,
+    428,
+    428
+   ],
+   "meta_sha256": "24ddbd5457fa772db80f3a36c4eab04a665816c57c5dd0f9c486712fbe7ff3c2",
+   "sha256": {
+    "mark.tif": "1a98c1d176831d7cc41d0c2b4ec471308b9d2396ac47b12360d32de6698004e4",
+    "v3_r.tif": "26e21a4d405b3ddd80233b04f32c462e3e67d65a34c4375f7865edb68907dcc9",
+    "surface.tifxyz/meta.json": "eaf8e89871a24841f5db26f32423ac9c9544cce8370a1661fa8d85bc048173b7",
+    "surface.tifxyz/x.tif": "dbd4b4bc57bfb9f98b75e08a5ce8a541c2aee80065ff4b9fbf38f0ca5d206bf0",
+    "surface.tifxyz/y.tif": "be41af7b34ea7f92806258a4927abf03fdc594168673511d7878550d1a04f2ed",
+    "surface.tifxyz/z.tif": "4de0ad08ce5cd7cc8bc271a132a33af39fd53168068721de0d9c13351c4f30e3"
+   }
+  },
+  "0846B_c2_f1": {
+   "scroll": "PHerc0846B",
+   "key": [
+    48,
+    36,
+    18
+   ],
+   "kind": "negative",
+   "side": "f",
+   "cause": "inclusion",
+   "split": "dev",
+   "voxel_um": 9.362,
+   "node_rc": [
+    76,
+    136
+   ],
+   "crop_yxhw": [
+    1551,
+    2754,
+    428,
+    428
+   ],
+   "meta_sha256": "677efa2eb27f8407ae77be271008c627fd4f2016cc8e8086496847054eb803e9",
+   "sha256": {
+    "mark.tif": "db166cf38fc2f48453d9b8df620a86e2e641e87f7f91dd1d6311b2a9528430ac",
+    "v3_f.tif": "5e94022d532c6260c2f863a7d9a3d8e00d8ce6fd85a2a6c7497a4564d8b6c571",
+    "surface.tifxyz/meta.json": "6a42714eae7da653cb3c4dba79506fe31fd710ddc236f52927b67e2a078e0f3f",
+    "surface.tifxyz/x.tif": "85ff4bbdb910d165d784e5a7240927fdf1f913232f9c015274356f0ba989d574",
+    "surface.tifxyz/y.tif": "8b5f87e3d6e0f749f48175224d9fcc263f6249166fbbd28df97ba70f6a19187a",
+    "surface.tifxyz/z.tif": "1f17e578f454052e4f8cd591f25d9d6c89e78659151d227a3bb27a457f6cc04b"
+   }
+  },
+  "0846B_c2_f2": {
+   "scroll": "PHerc0846B",
+   "key": [
+    36,
+    36,
+    29
+   ],
+   "kind": "negative",
+   "side": "f",
+   "cause": "plain_papyrus",
+   "split": "dev",
+   "voxel_um": 9.362,
+   "node_rc": [
+    0,
+    70
+   ],
+   "crop_yxhw": [
+    28,
+    1430,
+    428,
+    428
+   ],
+   "meta_sha256": "e070657f4e82c70748e4e5ca6f1714b5a954048d8a610cb337f1230ce084ce2e",
+   "sha256": {
+    "mark.tif": "1d4cb33a4f50850d7ce4aaa970fb216c8693637d3fa2dbd265f9f7da966e29ac",
+    "v3_f.tif": "20b77df2a6f41f64e31a9f2dbdfd930af676045db506161468419afb5b147152",
+    "surface.tifxyz/meta.json": "fe641a1bec111a76d6e025b6d7dbcffce73f73f5f121dca68f9ef9c6f7f6e5dc",
+    "surface.tifxyz/x.tif": "5db882899de0a75253e9fbc41ae77026b77e19fe06f8130cfe4f53314eb576d9",
+    "surface.tifxyz/y.tif": "79a05f6bc8765041e02ddfb88e69d4f71e2917208c96a56463c72939b2ec77b7",
+    "surface.tifxyz/z.tif": "dfa101608df8e4862263c902b91e5592995faa6be71a11473ec78f18f3daec23"
+   }
+  },
+  "0846B_c2_f3": {
+   "scroll": "PHerc0846B",
+   "key": [
+    38,
+    36,
+    27
+   ],
+   "kind": "negative",
+   "side": "f",
+   "cause": "plain_papyrus",
+   "split": "dev",
+   "voxel_um": 9.362,
+   "node_rc": [
+    14,
+    81
+   ],
+   "crop_yxhw": [
+    312,
+    1643,
+    428,
+    428
+   ],
+   "meta_sha256": "40b84b4c14115ef419aeb5a2253fac80e02da99cf17f6803ee4dd26fa436051f",
+   "sha256": {
+    "mark.tif": "8358aa0d236ca2348af2154d6a758be4dd3a926431b049794927b955ac094f20",
+    "v3_f.tif": "a8a82adcc93f1a4c35c3f880bf1a71074d1225489f1032db51c23efc799a5bf9",
+    "surface.tifxyz/meta.json": "ef7984942475b649453a0d1ff6a247f663ae6590e7ee7900b21412af8448a845",
+    "surface.tifxyz/x.tif": "2f7d6f34e31eab3c44404d07e4ab6d50774370eb625302d6f100f212d20c7898",
+    "surface.tifxyz/y.tif": "f16e63a390175b76b57ae006e4bb7821dffc750519625e89e30eb8ec8cea4173",
+    "surface.tifxyz/z.tif": "d109467295904b372fc2391e5ffbc3ed7892ef115bf7ede7b9df8375256404d4"
+   }
+  },
+  "0846B_c2_f4": {
+   "scroll": "PHerc0846B",
+   "key": [
+    47,
+    36,
+    32
+   ],
+   "kind": "negative",
+   "side": "f",
+   "cause": "crack_gap",
+   "split": "dev",
+   "voxel_um": 9.362,
+   "node_rc": [
+    71,
+    50
+   ],
+   "crop_yxhw": [
+    1456,
+    1039,
+    428,
+    428
+   ],
+   "meta_sha256": "181c64731ded0f8df622d3f7b54bf8251dece270158d854b4ca0985cc415efa5",
+   "sha256": {
+    "mark.tif": "49243869573df2e924b32bf6489ba38dd527d3142bf301d07cd283fabe1ff26e",
+    "v3_f.tif": "2c7b8c1235c15a9533de9d7061a8fa7d36ea07b0419536ef9b08701dbeafb072",
+    "surface.tifxyz/meta.json": "16986503707805831a50599a02976c3f6b640bc896d443cab63c13469d7f9734",
+    "surface.tifxyz/x.tif": "8cfbf5936613ee10d4288a70df3c3237709d4b5888bf5c9e90c17b0be3c71dfd",
+    "surface.tifxyz/y.tif": "6ed94ca45c07d4f7c40b2acb2476378195074f0c89a06697bbe1c37e8d2919fa",
+    "surface.tifxyz/z.tif": "c3eadb90686c75346c74a5a6c24c696b24450ded767ac284e4ed923c3b923ec3"
+   }
+  },
+  "0846B_c2_f5": {
+   "scroll": "PHerc0846B",
+   "key": [
+    47,
+    36,
+    23
+   ],
+   "kind": "negative",
+   "side": "f",
+   "cause": "plain_papyrus",
+   "split": "dev",
+   "voxel_um": 9.362,
+   "node_rc": [
+    69,
+    107
+   ],
+   "crop_yxhw": [
+    1412,
+    2167,
+    428,
+    428
+   ],
+   "meta_sha256": "a3bb3880c041d21965ad26651445dbf44036582b5bf4d87a8269c4d0de6b50d3",
+   "sha256": {
+    "mark.tif": "948b37a0f616f55697b39bf6bb7d234c6bdc1fd2a1a8e27774ac383e2e79df2c",
+    "v3_f.tif": "cba3be725019122e87b8f184973ada4ddff45b4ae954786d6dc58b8ae7713af4",
+    "surface.tifxyz/meta.json": "d666b6b55847a3cff4eb3318dc1da1b3954d385a310195fc539b17e85f823734",
+    "surface.tifxyz/x.tif": "db1d2f4bb0982521239dc5179f99be66eaa62209762fd6800979632ee7a719b3",
+    "surface.tifxyz/y.tif": "3eb9371e47deb283f6c5da29c7c76efb1b1edf479c7ca39d605da6fbe9ddeab9",
+    "surface.tifxyz/z.tif": "24d56a4786ee23461d0ce31f24935eb420e33d3e7cddba12e8c6dc116aa2b75b"
+   }
+  },
+  "0846B_c2_f6": {
+   "scroll": "PHerc0846B",
+   "key": [
+    44,
+    35,
+    37
+   ],
+   "kind": "negative",
+   "side": "f",
+   "cause": "crack_gap",
+   "split": "dev",
+   "voxel_um": 9.362,
+   "node_rc": [
+    52,
+    19
+   ],
+   "crop_yxhw": [
+    1067,
+    417,
+    428,
+    428
+   ],
+   "meta_sha256": "b8b1e46d4f087ca6c96194812122ba972274fa4a250c67e2127b194bed0eb346",
+   "sha256": {
+    "mark.tif": "7c5a4c859aa804381fd810a86d57bbc54a91a4c6332e720a1f1184478e329fe5",
+    "v3_f.tif": "f67b91e1c1cedc21b585f7ca3a4c170d7e0cfab4d3c4221dd107968b903e2de6",
+    "surface.tifxyz/meta.json": "f91b1dff3a86bf07197f2f6fb903d031b48fbc045f67ccab1b153f221bb62144",
+    "surface.tifxyz/x.tif": "4fda5b1afc81a37548f3962e97d6b14fedf01a22e498c85e002d6334bfabc382",
+    "surface.tifxyz/y.tif": "e88df54de6609c9eadfc853e9d07d123a6a2514ddb05fde672ca8e7ecb912ee8",
+    "surface.tifxyz/z.tif": "75eb56b576e2b3341bbc7ab2926e9ef684d5aef930fd624cff0bba1916ba0958"
+   }
+  },
+  "0846B_c3_f2": {
+   "scroll": "PHerc0846B",
+   "key": [
+    52,
+    39,
+    18
+   ],
+   "kind": "negative",
+   "side": "f",
+   "cause": "plain_papyrus",
+   "split": "test",
+   "voxel_um": 9.362,
+   "node_rc": [
+    38,
+    72
+   ],
+   "crop_yxhw": [
+    789,
+    1469,
+    428,
+    428
+   ],
+   "meta_sha256": "0fd40931c4840085323e3e2dc9f80b91b7fca1fdb9425a1a5a0880dbbeec4a96",
+   "sha256": {
+    "mark.tif": "43aa870cd9e60a5e657cf0203025011ce4a017dda8c65917feeeadac14716bbc",
+    "v3_f.tif": "e7f68646a96284c88aa1c680a48d090b2c796d3e53b3e268207c1c6bf2524e63",
+    "surface.tifxyz/meta.json": "2a2105071ef96afa502da5d6df5b8ffee9551af4f6beaa47193946785d813e56",
+    "surface.tifxyz/x.tif": "b3669612aa92cc3b66d2778bf70ed0104632aa0548391e6f2986f90496cdd65b",
+    "surface.tifxyz/y.tif": "66c7c50dadfdef014ae86b8010ba514a8f9d8db0516a573a10b56292a74751b0",
+    "surface.tifxyz/z.tif": "1d25a4fefa26fd8831b46daa82e30c399308e1f811d2a5aa5c011bbf0df80839"
+   }
+  },
+  "0846B_c3_f3": {
+   "scroll": "PHerc0846B",
+   "key": [
+    53,
+    39,
+    28
+   ],
+   "kind": "negative",
+   "side": "f",
+   "cause": "crack_gap",
+   "split": "test",
+   "voxel_um": 9.362,
+   "node_rc": [
+    39,
+    4
+   ],
+   "crop_yxhw": [
+    810,
+    108,
+    428,
+    428
+   ],
+   "meta_sha256": "47cb828aacb0551fe0f1d210bf0a3f003ccaac4e5330d74eec25ddad005f5963",
+   "sha256": {
+    "mark.tif": "e5b7bfc9ae1f38ffa4064cdd73acfb12858e65538ac93d19624862f15f1d5a59",
+    "v3_f.tif": "80b2d1a41f11040a575313bef15a19c57cc0aa52ac58937061565f5b6ca61ac4",
+    "surface.tifxyz/meta.json": "b7261a0417ad1d63c9ce717d409f94a67ab83d34234ce3675d6f7f8cb869d98d",
+    "surface.tifxyz/x.tif": "0d1a2a107388e034bd150614de03451a1a8c4b3c29a964983d028b54f8bfd3dc",
+    "surface.tifxyz/y.tif": "e5e0178f2f1952ef28f4a554c88e9930e3563d89ae7cb0c3ea4d864c4d2e35dd",
+    "surface.tifxyz/z.tif": "9936b2b69da2f716dab03e369ba903c91ff43e6960011a1b768e555cce378277"
+   }
+  },
+  "0846B_c3_f5": {
+   "scroll": "PHerc0846B",
+   "key": [
+    57,
+    38,
+    21
+   ],
+   "kind": "negative",
+   "side": "f",
+   "cause": "crack_gap",
+   "split": "test",
+   "voxel_um": 9.362,
+   "node_rc": [
+    74,
+    56
+   ],
+   "crop_yxhw": [
+    1505,
+    1142,
+    428,
+    428
+   ],
+   "meta_sha256": "22d39d5e9b381fd3c9645d838ea034478e8b4c5b2cb3cc91aa5d35ff3d5f32ea",
+   "sha256": {
+    "mark.tif": "1c9c7ea343caf05fb5851126e898c71f8fde11b4a9850ee16bda543b42efc301",
+    "v3_f.tif": "41ebca5f69fb7b8e61046742879279e23aa5fde66f2cd78f20e1ebeec5dc6064",
+    "surface.tifxyz/meta.json": "c374a0222c8f1f720bbf305e34f6f75c1cdbfca90c38d5b2be5a519a594e4e03",
+    "surface.tifxyz/x.tif": "3c22fe07ac790cdd018f736084d02b55e6e59401aea96d2a6384c976784f4ba8",
+    "surface.tifxyz/y.tif": "1e62f25aea5e2831ca27b173d956650e4adf8a80f90b57c6db8d8075dc4ae64e",
+    "surface.tifxyz/z.tif": "4a82adbc12417bf2c9a50ef8d54bb9a749e17ede837e014376b97e128a35e63d"
+   }
+  },
+  "0846B_c3_f6": {
+   "scroll": "PHerc0846B",
+   "key": [
+    56,
+    39,
+    15
+   ],
+   "kind": "negative",
+   "side": "f",
+   "cause": "crack_gap",
+   "split": "test",
+   "voxel_um": 9.362,
+   "node_rc": [
+    66,
+    90
+   ],
+   "crop_yxhw": [
+    1345,
+    1820,
+    428,
+    428
+   ],
+   "meta_sha256": "e812cdd7b60606bdb4dc1f59944592cf7f6a457e0ba5c4ae4efc52e130a4441d",
+   "sha256": {
+    "mark.tif": "18747be4bfe24e20921ebc1d062feeb61c80a26b0c50ada0f67f173d09c70abc",
+    "v3_f.tif": "e45aaf874cc36ff08cfd5092fe6f6d3dc7dc45266e37c115f59424b29005f310",
+    "surface.tifxyz/meta.json": "975b8f16ca6d69b562cdfb8c96aa230e91118ba53324330cc5216c98ec0e491d",
+    "surface.tifxyz/x.tif": "fece9fd08b4d108725e60e90391fd57aec9675fea1c58f0f49c340205675a4a2",
+    "surface.tifxyz/y.tif": "bc494b4714012c1372050565c158c7c83b6f0961c275b14e19b9a1056860f319",
+    "surface.tifxyz/z.tif": "530723eb178407078ac1bb22deabf22c60b3645563432bb933415d3bf5ce1bc4"
+   }
+  },
+  "0846B_c3_r4": {
+   "scroll": "PHerc0846B",
+   "key": [
+    54,
+    39,
+    22
+   ],
+   "kind": "negative",
+   "side": "r",
+   "cause": "crack_gap",
+   "split": "test",
+   "voxel_um": 9.362,
+   "node_rc": [
+    52,
+    49
+   ],
+   "crop_yxhw": [
+    1073,
+    1011,
+    428,
+    428
+   ],
+   "meta_sha256": "edc1ea2954a8c7d16c860f1ca924f564fa958529847841a7aa74da78be46198d",
+   "sha256": {
+    "mark.tif": "c136efc45d4a60ef02d1f15923e6dfb6e2cd2f554f03695aeecb97461aa96b47",
+    "v3_r.tif": "039c7d347fdcd490aa6bb99d5a7d19c495add4513dcd138d98b4dff55a02f44c",
+    "surface.tifxyz/meta.json": "5fb5189467fbb8043a3b9ba79b3e619123dfa2fbca274914c105b7d5bdbd34db",
+    "surface.tifxyz/x.tif": "4a18866622d8476bd2678bddd0a4a971c51e7c58cf621c399f394c4ce1f33398",
+    "surface.tifxyz/y.tif": "897015f3b7436c34738cb738c796965eb36621d38801b974412e8126a091f2cd",
+    "surface.tifxyz/z.tif": "5b7d7eb38edcec2ab3c595ec60e20fae204488ed04db2dc194250269a98338ab"
+   }
+  },
+  "0846B_c3_r5": {
+   "scroll": "PHerc0846B",
+   "key": [
+    56,
+    39,
+    19
+   ],
+   "kind": "negative",
+   "side": "r",
+   "cause": "crack_gap",
+   "split": "test",
+   "voxel_um": 9.362,
+   "node_rc": [
+    61,
+    66
+   ],
+   "crop_yxhw": [
+    1243,
+    1355,
+    428,
+    428
+   ],
+   "meta_sha256": "bc9429835667944f58c5356cfce9ebcb5c9b5f89ba91f5f6e6edff38c9afa379",
+   "sha256": {
+    "mark.tif": "47d2e308bac1b1eea0d625eaeff33c2aae9210d4a998a4d69cc414f898f674e2",
+    "v3_r.tif": "b24b72d395354389a4b4cd17a7c10b839e2ce6e4414f1224a1d0661c9fa2999b",
+    "surface.tifxyz/meta.json": "8f30be7d7061bbb7f5f047b30ddd39464044558c167e046c70190de57aa6f445",
+    "surface.tifxyz/x.tif": "4767fa80f881694240ea191e6d68743ef04e1fb56101092b2cdebd1cc9bc1d05",
+    "surface.tifxyz/y.tif": "f774c3175a254968a0606a3cbb2e18599254b518197533952e8461caf336ca60",
+    "surface.tifxyz/z.tif": "602a9983624ace857c9d46e2a9f8c23f63d5e9ee2c22a75855db72184d105529"
+   }
+  }
+ }
+}

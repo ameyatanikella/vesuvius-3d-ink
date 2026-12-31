@@ -1,0 +1,6 @@
+-r ../requirements.txt
+requests>=2.32,<3
+pillow>=11
+tifffile>=2025.1
+imagecodecs>=2025.1
+numcodecs>=0.15,<1

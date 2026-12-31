@@ -1,0 +1,8 @@
+# Python 3.12. For NVIDIA, install a compatible PyTorch CUDA wheel first.
+numpy>=2.0,<3
+scipy>=1.14,<2
+torch>=2.8,<3
+zarr>=3.1,<4
+fsspec>=2025.7
+aiohttp>=3.11
+s3fs>=2025.7
